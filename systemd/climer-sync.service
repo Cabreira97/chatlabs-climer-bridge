@@ -1,0 +1,10 @@
+[Unit]
+Description=CLIMER Bridge nightly Oracle to Neon sync
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/arthurlongchamp/Projetos/oracle-chatlabs
+EnvironmentFile=/home/arthurlongchamp/Projetos/oracle-chatlabs/.env
+Environment=NODE_ENV=production
+ExecStart=/home/arthurlongchamp/.nvm/versions/node/v24.21.0/bin/node /home/arthurlongchamp/Projetos/oracle-chatlabs/sync-clients.js
+TimeoutStartSec=15min
