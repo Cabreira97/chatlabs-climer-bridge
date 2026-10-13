@@ -1,6 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { mapClient, parsePhones, parseEmails, validateCounts } = require('../sync-clients');
+const { mapClient, mapCredit, assertCreditColumns, parsePhones, parseEmails, validateCounts } = require('../sync-clients');
+const { CREDIT_COLUMNS } = require('../credit-columns');
 
 test('mapeamento preserva os campos conhecidos sem inventar dados ausentes', () => {
   const client = mapClient({ CDPESSOACLI: 17, NOPESSOACLI: ' Cliente ', FLGATIVO: 'S' });
@@ -10,10 +11,31 @@ test('mapeamento preserva os campos conhecidos sem inventar dados ausentes', () 
   assert.equal(client.pessoa_ativa, false);
   assert.equal(client.saldo_fidelidade, 0);
   assert.equal(client.documento, null);
+  assert.equal(mapClient({ CDPESSOACLI: 17, CDGRPPESSOA: 42 }).cdgrppessoa, 42);
   assert.deepEqual(parsePhones('(11) 99999-8888; (11) 99999-8888'), [
     { digits: '11999998888', whatsapp: '5511999998888' },
   ]);
   assert.deepEqual(parseEmails('A@EXAMPLE.COM; a@example.com'), ['a@example.com']);
+});
+
+test('crédito preserva colunas da origem e transforma a data sentinela em NULL', () => {
+  const credit = mapCredit({
+    CDGRPPESSOA: 42,
+    VLRLIMITECREDITO: 5000,
+    SLDLIMITECREDITO: 1200,
+    DTLIMITECREDITO: new Date('1800-01-01T03:06:28.000Z'),
+  });
+  assert.equal(credit.cdgrppessoa, 42);
+  assert.equal(credit.vlrlimitecredito, 5000);
+  assert.equal(credit.sldlimitecredito, 1200);
+  assert.equal(credit.dtlimitecredito, null);
+});
+
+test('coluna removida da FIN_CREDITO impede o sync antes da carga', () => {
+  const names = CREDIT_COLUMNS.map(([name]) => name);
+  assert.doesNotThrow(() => assertCreditColumns(names));
+  assert.throws(() => assertCreditColumns(names.filter(name => name !== 'SLDLIMITECREDITO')),
+    /FIN_CREDITO sem colunas esperadas: SLDLIMITECREDITO/);
 });
 
 test('carga completa aceita repetição e crescimento, rejeita vazio ou queda brusca em qualquer tabela', () => {

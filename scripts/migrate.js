@@ -8,9 +8,11 @@ async function main() {
   const client = new Client({ connectionString: process.env.DATABASE_URL });
   try {
     await client.connect();
-    const sql = fs.readFileSync(path.join(__dirname, '..', 'migrations', '001_atomic_refresh.sql'), 'utf8');
     await client.query('BEGIN');
-    await client.query(sql);
+    for (const file of ['001_atomic_refresh.sql', '002_client_credit.sql']) {
+      const sql = fs.readFileSync(path.join(__dirname, '..', 'migrations', file), 'utf8');
+      await client.query(sql);
+    }
     await client.query('COMMIT');
     console.log('Schema de staging pronto');
   } catch (error) {
