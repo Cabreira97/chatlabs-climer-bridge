@@ -1,0 +1,11 @@
+{
+  "serverVersion": "10.2.0.4.0",
+  "clientVersion": "11.2.0.4.0",
+  "connection": [
+    {
+      "USUARIO": "CHATLABS",
+      "BANCO": "CLIMER",
+      "SCHEMA_ATUAL": "CHATLABS"
+    }
+  ]
+}

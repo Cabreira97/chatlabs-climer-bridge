@@ -1,0 +1,9 @@
+[
+  {
+    "SYNONYM": "VW_CLIENTE",
+    "TARGET_OWNER": "BIS",
+    "TARGET": "VW_CLIENTE",
+    "TARGET_TYPE": "VIEW",
+    "MATCHES": "CLIENT, CLIENTE"
+  }
+]

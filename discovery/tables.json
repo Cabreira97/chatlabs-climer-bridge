@@ -1,0 +1,20 @@
+[
+  {
+    "OWNER": "BIS",
+    "OBJECT_NAME": "TOAD_PLAN_TABLE",
+    "OBJECT_TYPE": "TABLE",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "OLAP_SESSION_CUBES",
+    "OBJECT_TYPE": "TABLE",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "OLAP_SESSION_DIMS",
+    "OBJECT_TYPE": "TABLE",
+    "STATUS": "VALID"
+  }
+]

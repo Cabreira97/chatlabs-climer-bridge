@@ -1,0 +1,4418 @@
+[
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "CDPESSOACLI",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "NOPESSOACLI",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 153
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "NOPESSOA",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 100
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "NOFANTASIA",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "NOESTABELECIMENTO",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 50
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "CDTIPOGRPPESSOA",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "CGCCIC",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 15
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "NRINSEST",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 16
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "NRINSMUNICIP",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 15
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "CDPESSOAREPRES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 11,
+    "COLUMN_NAME": "CDFORMACONHECIMENTO",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 12,
+    "COLUMN_NAME": "DTCADASTRO",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 13,
+    "COLUMN_NAME": "CDUSRCAD",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 14,
+    "COLUMN_NAME": "DTALTERACAO",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 15,
+    "COLUMN_NAME": "CDUSRALT",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 16,
+    "COLUMN_NAME": "CDPROFISSAO",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 17,
+    "COLUMN_NAME": "CDATIVIDADE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 18,
+    "COLUMN_NAME": "FLGATIVO",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 19,
+    "COLUMN_NAME": "TXTEMAIL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 999
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 20,
+    "COLUMN_NAME": "TXTHOMEPAGE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 100
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 21,
+    "COLUMN_NAME": "CDGRPPESSOA",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 22,
+    "COLUMN_NAME": "FLGATIVOPESSOA",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 23,
+    "COLUMN_NAME": "DTNASC",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 8
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 24,
+    "COLUMN_NAME": "SEXO",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 25,
+    "COLUMN_NAME": "FLGCONSUMFINAL",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 26,
+    "COLUMN_NAME": "FLGRETEMISSQN",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 27,
+    "COLUMN_NAME": "NRRG",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 15
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 28,
+    "COLUMN_NAME": "FLGNOESTABNF",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 29,
+    "COLUMN_NAME": "FLGICMSART15",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 30,
+    "COLUMN_NAME": "FLGOBRIGACUPOM",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 31,
+    "COLUMN_NAME": "FLGRETEM10833",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 32,
+    "COLUMN_NAME": "FLGRETEM10865",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 33,
+    "COLUMN_NAME": "SENHA",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 34,
+    "COLUMN_NAME": "OBSERVACAO",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 35,
+    "COLUMN_NAME": "NOPAI",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 50
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 36,
+    "COLUMN_NAME": "NOMAE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 50
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 37,
+    "COLUMN_NAME": "ORGAORG",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 5
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 38,
+    "COLUMN_NAME": "CDESTADOCIVIL",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 39,
+    "COLUMN_NAME": "CDPAISNASC",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 2
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 40,
+    "COLUMN_NAME": "CDINSTRUCAO",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 41,
+    "COLUMN_NAME": "NOCONJUGE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 50
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 42,
+    "COLUMN_NAME": "CDREGIAOVENDA",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 43,
+    "COLUMN_NAME": "CDPESSOATRANSP",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 44,
+    "COLUMN_NAME": "CDPORTADOR",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 45,
+    "COLUMN_NAME": "CDTIPOCOBRANCA",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 46,
+    "COLUMN_NAME": "CDCTABANCARIA",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 47,
+    "COLUMN_NAME": "CDTEXTONF",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 48,
+    "COLUMN_NAME": "CDINSTRUCAOTP1",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 49,
+    "COLUMN_NAME": "CDINSTRUCAOTP2",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 50,
+    "COLUMN_NAME": "FLGACEITACONTATO",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 51,
+    "COLUMN_NAME": "FLGAGRUPAFATURA",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 52,
+    "COLUMN_NAME": "CDTIPOPAGTO",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 53,
+    "COLUMN_NAME": "CDCONDPAGTO",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 54,
+    "COLUMN_NAME": "NRFONE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 250
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 55,
+    "COLUMN_NAME": "FLGCARTAOF",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 56,
+    "COLUMN_NAME": "FLGCAUCAO",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 57,
+    "COLUMN_NAME": "CDTIMEFUTEBOL",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 58,
+    "COLUMN_NAME": "NRTABPRECO",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 59,
+    "COLUMN_NAME": "PERCREDUZBASECOMIS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 60,
+    "COLUMN_NAME": "TPRETENCAOIR",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 61,
+    "COLUMN_NAME": "DTLIBCARTAOF",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 62,
+    "COLUMN_NAME": "DTCONSULTASINTEGRA",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 63,
+    "COLUMN_NAME": "FLGATIVOSINTEGRA",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 64,
+    "COLUMN_NAME": "DTCONSULTACREDITO",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 65,
+    "COLUMN_NAME": "CDREDECOMPRA",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 66,
+    "COLUMN_NAME": "TPFRETEPADRAO",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 67,
+    "COLUMN_NAME": "CDCANALVENDA",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 68,
+    "COLUMN_NAME": "PERCCOMIS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 69,
+    "COLUMN_NAME": "FLGEQUIFAX",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 70,
+    "COLUMN_NAME": "VLRSALDOFIDELIDADE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 71,
+    "COLUMN_NAME": "CDPESSOAEMPCAD",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 72,
+    "COLUMN_NAME": "CDESPECIALIZACAO",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 73,
+    "COLUMN_NAME": "CDENTIDADEENSINO",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 74,
+    "COLUMN_NAME": "TPCONTATO",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 75,
+    "COLUMN_NAME": "CDPESSOARESP",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 76,
+    "COLUMN_NAME": "NRSUFRAMA",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 9
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 77,
+    "COLUMN_NAME": "CDFIGURATRIBUTARIA",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 78,
+    "COLUMN_NAME": "CDROTAVENDA",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 79,
+    "COLUMN_NAME": "CDROTAENTREGA",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 80,
+    "COLUMN_NAME": "NRDOCPROFISSIONAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 20
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 81,
+    "COLUMN_NAME": "PERCDESCTABPRECO",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 82,
+    "COLUMN_NAME": "PERCDESCTABPRECO2",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 83,
+    "COLUMN_NAME": "FLGACEITABLOQUETOMAIL",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 84,
+    "COLUMN_NAME": "INDIE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 85,
+    "COLUMN_NAME": "CDCIDADENASC",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 86,
+    "COLUMN_NAME": "CDCLASSIFICACAOABC",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 87,
+    "COLUMN_NAME": "FLGCOMISSAODOBRADA",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 88,
+    "COLUMN_NAME": "FLGPENDENCIA",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 89,
+    "COLUMN_NAME": "NRIDESTRANGEIRO",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 20
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 90,
+    "COLUMN_NAME": "DIAVENCTO",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 91,
+    "COLUMN_NAME": "CDTPFRETE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 92,
+    "COLUMN_NAME": "URL_SKYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 200
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 93,
+    "COLUMN_NAME": "URL_FACEBOOK",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 200
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 94,
+    "COLUMN_NAME": "URL_TWITER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 200
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 95,
+    "COLUMN_NAME": "URL_INSTAGRAM",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 200
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 96,
+    "COLUMN_NAME": "DTFUNDACAO",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 97,
+    "COLUMN_NAME": "NRDIASENTREVISITAS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 98,
+    "COLUMN_NAME": "ORDEMROTAVENDA",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 99,
+    "COLUMN_NAME": "FLGFACTORING",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 100,
+    "COLUMN_NAME": "INDCOMERC",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 101,
+    "COLUMN_NAME": "FLGENTGOV",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "BIS",
+    "TABLE_NAME": "VW_CLIENTE",
+    "COLUMN_ID": 102,
+    "COLUMN_NAME": "TPENTGOV",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_ANNOTATION_TEXT_METADATA",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_ANNOTATION_TEXT_METADATA",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_ANNOTATION_TEXT_METADATA",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "COLUMN_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1024
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_ANNOTATION_TEXT_METADATA",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "MAP_BASE_SCALE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_ANNOTATION_TEXT_METADATA",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "TEXT_EXPRESSION",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_ANNOTATION_TEXT_METADATA",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "TEXT_ATTRIBUTES",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_GEOM_METADATA",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_GEOM_METADATA",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_GEOM_METADATA",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "COLUMN_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1024
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_GEOM_METADATA",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "DIMINFO",
+    "DATA_TYPE": "SDO_DIM_ARRAY",
+    "DATA_LENGTH": 624
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_GEOM_METADATA",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "SRID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_GEOR_SYSDATA",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "METADATA_COLUMN_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1024
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "SDO_INDEX_OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "SDO_INDEX_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "SDO_LEVEL",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "SDO_NUMTILES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "SDO_MAXLEVEL",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "SDO_COMMIT_INTERVAL",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "SDO_INDEX_TABLE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "SDO_INDEX_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "SDO_INDEX_PRIMARY",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "SDO_TSNAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 11,
+    "COLUMN_NAME": "SDO_COLUMN_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 2048
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 12,
+    "COLUMN_NAME": "SDO_RTREE_HEIGHT",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 13,
+    "COLUMN_NAME": "SDO_RTREE_NUM_NODES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 14,
+    "COLUMN_NAME": "SDO_RTREE_DIMENSIONALITY",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 15,
+    "COLUMN_NAME": "SDO_RTREE_FANOUT",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 16,
+    "COLUMN_NAME": "SDO_RTREE_ROOT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 17,
+    "COLUMN_NAME": "SDO_RTREE_SEQ_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 18,
+    "COLUMN_NAME": "SDO_FIXED_META",
+    "DATA_TYPE": "RAW",
+    "DATA_LENGTH": 255
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 19,
+    "COLUMN_NAME": "SDO_TABLESPACE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 20,
+    "COLUMN_NAME": "SDO_INITIAL_EXTENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 21,
+    "COLUMN_NAME": "SDO_NEXT_EXTENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 22,
+    "COLUMN_NAME": "SDO_PCTINCREASE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 23,
+    "COLUMN_NAME": "SDO_MIN_EXTENTS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 24,
+    "COLUMN_NAME": "SDO_MAX_EXTENTS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 25,
+    "COLUMN_NAME": "SDO_INDEX_DIMS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 26,
+    "COLUMN_NAME": "SDO_LAYER_GTYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 27,
+    "COLUMN_NAME": "SDO_RTREE_PCTFREE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 28,
+    "COLUMN_NAME": "SDO_INDEX_PARTITION",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 29,
+    "COLUMN_NAME": "SDO_PARTITIONED",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 30,
+    "COLUMN_NAME": "SDO_RTREE_QUALITY",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 31,
+    "COLUMN_NAME": "SDO_INDEX_VERSION",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 32,
+    "COLUMN_NAME": "SDO_INDEX_GEODETIC",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 8
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 33,
+    "COLUMN_NAME": "SDO_INDEX_STATUS",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 34,
+    "COLUMN_NAME": "SDO_NL_INDEX_TABLE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 33
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 35,
+    "COLUMN_NAME": "SDO_DML_BATCH_SIZE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 36,
+    "COLUMN_NAME": "SDO_RTREE_ENT_XPND",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_INDEX_METADATA",
+    "COLUMN_ID": 37,
+    "COLUMN_NAME": "SDO_ROOT_MBR",
+    "DATA_TYPE": "SDO_GEOMETRY",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_LRS_METADATA",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_LRS_METADATA",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_LRS_METADATA",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "COLUMN_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_LRS_METADATA",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "DIM_POS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_LRS_METADATA",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "DIM_UNIT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_MAPS",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "DEFINITION",
+    "DATA_TYPE": "CLOB",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "NETWORK",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 24
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "NETWORK_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "NETWORK_CATEGORY",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 12
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "GEOMETRY_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 24
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "NETWORK_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 24
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "NO_OF_HIERARCHY_LEVELS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "NO_OF_PARTITIONS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "LRS_TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "LRS_GEOM_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 11,
+    "COLUMN_NAME": "NODE_TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 12,
+    "COLUMN_NAME": "NODE_GEOM_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 13,
+    "COLUMN_NAME": "NODE_COST_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1024
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 14,
+    "COLUMN_NAME": "NODE_PARTITION_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 15,
+    "COLUMN_NAME": "NODE_DURATION_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 16,
+    "COLUMN_NAME": "LINK_TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 17,
+    "COLUMN_NAME": "LINK_GEOM_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 18,
+    "COLUMN_NAME": "LINK_DIRECTION",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 12
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 19,
+    "COLUMN_NAME": "LINK_COST_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1024
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 20,
+    "COLUMN_NAME": "LINK_PARTITION_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 21,
+    "COLUMN_NAME": "LINK_DURATION_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 22,
+    "COLUMN_NAME": "PATH_TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 23,
+    "COLUMN_NAME": "PATH_GEOM_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 24,
+    "COLUMN_NAME": "PATH_LINK_TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 25,
+    "COLUMN_NAME": "PARTITION_TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 26,
+    "COLUMN_NAME": "TOPOLOGY",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 27,
+    "COLUMN_NAME": "USER_DEFINED_DATA",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 28,
+    "COLUMN_NAME": "EXTERNAL_REFERENCES",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_STYLES",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "DEFINITION",
+    "DATA_TYPE": "CLOB",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "TOPOLOGY",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 20
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "TOPOLOGY_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "TOLERANCE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "SRID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "TABLE_OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "COLUMN_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "TG_LAYER_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "TG_LAYER_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 10
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 11,
+    "COLUMN_NAME": "TG_LAYER_LEVEL",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 12,
+    "COLUMN_NAME": "CHILD_LAYER_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 13,
+    "COLUMN_NAME": "NODE_SEQUENCE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 27
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 14,
+    "COLUMN_NAME": "EDGE_SEQUENCE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 27
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 15,
+    "COLUMN_NAME": "FACE_SEQUENCE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 27
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 16,
+    "COLUMN_NAME": "TG_SEQUENCE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 25
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "ALL_SDO_TOPO_METADATA",
+    "COLUMN_ID": 17,
+    "COLUMN_NAME": "DIGITS_RIGHT_OF_DECIMAL",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "DBA_SDO_MAPS",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "DEFINITION",
+    "DATA_TYPE": "CLOB",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "DBA_SDO_STYLES",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "DEFINITION",
+    "DATA_TYPE": "CLOB",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "SDO_INDEX_OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "SDO_INDEX_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "SDO_LEVEL",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "SDO_NUMTILES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "SDO_MAXLEVEL",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "SDO_COMMIT_INTERVAL",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "SDO_INDEX_TABLE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "SDO_INDEX_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "SDO_INDEX_PRIMARY",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "SDO_TSNAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 11,
+    "COLUMN_NAME": "SDO_COLUMN_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 2048
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 12,
+    "COLUMN_NAME": "SDO_RTREE_HEIGHT",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 13,
+    "COLUMN_NAME": "SDO_RTREE_NUM_NODES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 14,
+    "COLUMN_NAME": "SDO_RTREE_DIMENSIONALITY",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 15,
+    "COLUMN_NAME": "SDO_RTREE_FANOUT",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 16,
+    "COLUMN_NAME": "SDO_RTREE_ROOT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 17,
+    "COLUMN_NAME": "SDO_RTREE_SEQ_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 18,
+    "COLUMN_NAME": "SDO_FIXED_META",
+    "DATA_TYPE": "RAW",
+    "DATA_LENGTH": 255
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 19,
+    "COLUMN_NAME": "SDO_TABLESPACE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 20,
+    "COLUMN_NAME": "SDO_INITIAL_EXTENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 21,
+    "COLUMN_NAME": "SDO_NEXT_EXTENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 22,
+    "COLUMN_NAME": "SDO_PCTINCREASE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 23,
+    "COLUMN_NAME": "SDO_MIN_EXTENTS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 24,
+    "COLUMN_NAME": "SDO_MAX_EXTENTS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 25,
+    "COLUMN_NAME": "SDO_INDEX_DIMS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 26,
+    "COLUMN_NAME": "SDO_LAYER_GTYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 27,
+    "COLUMN_NAME": "SDO_RTREE_PCTFREE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 28,
+    "COLUMN_NAME": "SDO_INDEX_PARTITION",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 29,
+    "COLUMN_NAME": "SDO_PARTITIONED",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 30,
+    "COLUMN_NAME": "SDO_RTREE_QUALITY",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 31,
+    "COLUMN_NAME": "SDO_INDEX_VERSION",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 32,
+    "COLUMN_NAME": "SDO_INDEX_GEODETIC",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 8
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 33,
+    "COLUMN_NAME": "SDO_INDEX_STATUS",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 34,
+    "COLUMN_NAME": "SDO_NL_INDEX_TABLE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 33
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 35,
+    "COLUMN_NAME": "SDO_DML_BATCH_SIZE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 36,
+    "COLUMN_NAME": "SDO_RTREE_ENT_XPND",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "MY_SDO_INDEX_METADATA",
+    "COLUMN_ID": 37,
+    "COLUMN_NAME": "SDO_ROOT_MBR",
+    "DATA_TYPE": "SDO_GEOMETRY",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "SDO_GR_MOSAIC_0",
+    "COLUMN_ID": 27,
+    "COLUMN_NAME": "META",
+    "DATA_TYPE": "XMLTYPE",
+    "DATA_LENGTH": 2000
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_ANNOTATION_TEXT_METADATA",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_ANNOTATION_TEXT_METADATA",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "COLUMN_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1024
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_ANNOTATION_TEXT_METADATA",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "MAP_BASE_SCALE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_ANNOTATION_TEXT_METADATA",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "TEXT_EXPRESSION",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_ANNOTATION_TEXT_METADATA",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "TEXT_ATTRIBUTES",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_GEOM_METADATA",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_GEOM_METADATA",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "COLUMN_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1024
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_GEOM_METADATA",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "DIMINFO",
+    "DATA_TYPE": "SDO_DIM_ARRAY",
+    "DATA_LENGTH": 624
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_GEOM_METADATA",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "SRID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_GEOR_SYSDATA",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "METADATA_COLUMN_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1024
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "SDO_INDEX_OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "SDO_INDEX_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "SDO_LEVEL",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "SDO_NUMTILES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "SDO_MAXLEVEL",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "SDO_COMMIT_INTERVAL",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "SDO_INDEX_TABLE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "SDO_INDEX_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "SDO_INDEX_PRIMARY",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "SDO_TSNAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 11,
+    "COLUMN_NAME": "SDO_COLUMN_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 2048
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 12,
+    "COLUMN_NAME": "SDO_RTREE_HEIGHT",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 13,
+    "COLUMN_NAME": "SDO_RTREE_NUM_NODES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 14,
+    "COLUMN_NAME": "SDO_RTREE_DIMENSIONALITY",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 15,
+    "COLUMN_NAME": "SDO_RTREE_FANOUT",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 16,
+    "COLUMN_NAME": "SDO_RTREE_ROOT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 17,
+    "COLUMN_NAME": "SDO_RTREE_SEQ_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 18,
+    "COLUMN_NAME": "SDO_FIXED_META",
+    "DATA_TYPE": "RAW",
+    "DATA_LENGTH": 255
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 19,
+    "COLUMN_NAME": "SDO_TABLESPACE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 20,
+    "COLUMN_NAME": "SDO_INITIAL_EXTENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 21,
+    "COLUMN_NAME": "SDO_NEXT_EXTENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 22,
+    "COLUMN_NAME": "SDO_PCTINCREASE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 23,
+    "COLUMN_NAME": "SDO_MIN_EXTENTS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 24,
+    "COLUMN_NAME": "SDO_MAX_EXTENTS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 25,
+    "COLUMN_NAME": "SDO_INDEX_DIMS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 26,
+    "COLUMN_NAME": "SDO_LAYER_GTYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 27,
+    "COLUMN_NAME": "SDO_RTREE_PCTFREE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 28,
+    "COLUMN_NAME": "SDO_INDEX_PARTITION",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 29,
+    "COLUMN_NAME": "SDO_PARTITIONED",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 30,
+    "COLUMN_NAME": "SDO_RTREE_QUALITY",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 31,
+    "COLUMN_NAME": "SDO_INDEX_VERSION",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 32,
+    "COLUMN_NAME": "SDO_INDEX_GEODETIC",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 8
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 33,
+    "COLUMN_NAME": "SDO_INDEX_STATUS",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 34,
+    "COLUMN_NAME": "SDO_NL_INDEX_TABLE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 33
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 35,
+    "COLUMN_NAME": "SDO_DML_BATCH_SIZE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 36,
+    "COLUMN_NAME": "SDO_RTREE_ENT_XPND",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_INDEX_METADATA",
+    "COLUMN_ID": 37,
+    "COLUMN_NAME": "SDO_ROOT_MBR",
+    "DATA_TYPE": "SDO_GEOMETRY",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_LRS_METADATA",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_LRS_METADATA",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "COLUMN_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_LRS_METADATA",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "DIM_POS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_LRS_METADATA",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "DIM_UNIT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_MAPS",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "DEFINITION",
+    "DATA_TYPE": "CLOB",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "NETWORK",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 24
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "NETWORK_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "NETWORK_CATEGORY",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 12
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "GEOMETRY_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 24
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "NETWORK_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 24
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "NO_OF_HIERARCHY_LEVELS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "NO_OF_PARTITIONS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "LRS_TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "LRS_GEOM_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "NODE_TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 11,
+    "COLUMN_NAME": "NODE_GEOM_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 12,
+    "COLUMN_NAME": "NODE_COST_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1024
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 13,
+    "COLUMN_NAME": "NODE_PARTITION_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 14,
+    "COLUMN_NAME": "NODE_DURATION_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 15,
+    "COLUMN_NAME": "LINK_TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 16,
+    "COLUMN_NAME": "LINK_GEOM_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 17,
+    "COLUMN_NAME": "LINK_DIRECTION",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 12
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 18,
+    "COLUMN_NAME": "LINK_COST_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1024
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 19,
+    "COLUMN_NAME": "LINK_PARTITION_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 20,
+    "COLUMN_NAME": "LINK_DURATION_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 21,
+    "COLUMN_NAME": "PATH_TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 22,
+    "COLUMN_NAME": "PATH_GEOM_COLUMN",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 23,
+    "COLUMN_NAME": "PATH_LINK_TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 24,
+    "COLUMN_NAME": "PARTITION_TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 25,
+    "COLUMN_NAME": "TOPOLOGY",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 26,
+    "COLUMN_NAME": "USER_DEFINED_DATA",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_NETWORK_METADATA",
+    "COLUMN_ID": 27,
+    "COLUMN_NAME": "EXTERNAL_REFERENCES",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_STYLES",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "DEFINITION",
+    "DATA_TYPE": "CLOB",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "TOPOLOGY",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 20
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "TOPOLOGY_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "TOLERANCE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "SRID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "TABLE_SCHEMA",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "COLUMN_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 32
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "TG_LAYER_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "TG_LAYER_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 10
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 11,
+    "COLUMN_NAME": "TG_LAYER_LEVEL",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 12,
+    "COLUMN_NAME": "CHILD_LAYER_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 13,
+    "COLUMN_NAME": "NODE_SEQUENCE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 27
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 14,
+    "COLUMN_NAME": "EDGE_SEQUENCE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 27
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 15,
+    "COLUMN_NAME": "FACE_SEQUENCE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 27
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 16,
+    "COLUMN_NAME": "TG_SEQUENCE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 25
+  },
+  {
+    "OWNER": "MDSYS",
+    "TABLE_NAME": "USER_SDO_TOPO_METADATA",
+    "COLUMN_ID": 17,
+    "COLUMN_NAME": "DIGITS_RIGHT_OF_DECIMAL",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_ALL_TABLES",
+    "COLUMN_ID": 43,
+    "COLUMN_NAME": "ROW_MOVEMENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 8
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_AWS",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "PAGESPACES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_AW_PS",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "MAXPAGES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_DIM_ATTRIBUTES",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "INFERRED",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_JAVA_CLASSES",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "IS_FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_JAVA_FIELDS",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "IS_FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_JAVA_INNERS",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "IS_FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_JAVA_METHODS",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "IS_FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_OBJECT_TABLES",
+    "COLUMN_ID": 43,
+    "COLUMN_NAME": "ROW_MOVEMENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 8
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_PROPAGATION",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "PROPAGATION_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_PROPAGATION",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "SOURCE_QUEUE_OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_PROPAGATION",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "SOURCE_QUEUE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_PROPAGATION",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "DESTINATION_QUEUE_OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_PROPAGATION",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "DESTINATION_QUEUE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_PROPAGATION",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "DESTINATION_DBLINK",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 128
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_PROPAGATION",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "RULE_SET_OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_PROPAGATION",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "RULE_SET_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_PROPAGATION",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "NEGATIVE_RULE_SET_OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_PROPAGATION",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "NEGATIVE_RULE_SET_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_PROPAGATION",
+    "COLUMN_ID": 11,
+    "COLUMN_NAME": "QUEUE_TO_QUEUE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 5
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_PROPAGATION",
+    "COLUMN_ID": 12,
+    "COLUMN_NAME": "STATUS",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 8
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_PROPAGATION",
+    "COLUMN_ID": 13,
+    "COLUMN_NAME": "ERROR_MESSAGE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_PROPAGATION",
+    "COLUMN_ID": 14,
+    "COLUMN_NAME": "ERROR_DATE",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPPROP",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "PROPAGATE_COMMENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 80
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "SNAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "ONAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "CONFLICT_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 10
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "REFERENCE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "SEQUENCE_NO",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "METHOD_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 80
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "FUNCTION_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 92
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "PRIORITY_GROUP",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "RESOLUTION_COMMENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 80
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION_METHOD",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "CONFLICT_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 10
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION_METHOD",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "METHOD_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 80
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "SNAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "ONAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "CONFLICT_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 10
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "REFERENCE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "METHOD_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 80
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "FUNCTION_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 92
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "PRIORITY_GROUP",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "RESOLVED_DATE",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "PRIMARY_KEY_VALUE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 2000
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOL_STATS_CONTROL",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "SNAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOL_STATS_CONTROL",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "ONAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOL_STATS_CONTROL",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "CREATED",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOL_STATS_CONTROL",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "STATUS",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 9
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOL_STATS_CONTROL",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "STATUS_UPDATE_DATE",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOL_STATS_CONTROL",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "PURGED_DATE",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOL_STATS_CONTROL",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "LAST_PURGE_START_DATE",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_REPRESOL_STATS_CONTROL",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "LAST_PURGE_END_DATE",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_SCHEDULER_JOBS",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "CLIENT_ID",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_SCHEDULER_JOB_LOG",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "CLIENT_ID",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_SCHEDULER_PROGRAM_ARGS",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "METADATA_ATTRIBUTE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 19
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_SCHEDULER_WINDOW_LOG",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "CLIENT_ID",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_SQLJ_TYPES",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "PREDEFINED",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_SQLJ_TYPES",
+    "COLUMN_ID": 11,
+    "COLUMN_NAME": "FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_SQLJ_TYPE_METHODS",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_TABLES",
+    "COLUMN_ID": 40,
+    "COLUMN_NAME": "ROW_MOVEMENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 8
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_TYPES",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "PREDEFINED",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_TYPES",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "ALL_TYPE_METHODS",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "EXU816TGRU",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "DEFINITION",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "EXU81TGRU",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "DEFINITION",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "EXU8TGRU",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "DEFINITION",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "EXU92TGRU",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "DEFINITION",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "GLOBAL_CONTEXT",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "CLIENT_IDENTIFIER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 65
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "GV_$AW_CALC",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "POOL_NEW_PAGES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "GV_$AW_CALC",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "POOL_RECLAIMED_PAGES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "GV_$AW_OLAP",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "TEMP_SPACE_PAGES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "GV_$AW_OLAP",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "POOL_CHANGED_PAGES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "GV_$AW_OLAP",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "POOL_UNCHANGED_PAGES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "GV_$AW_SESSION_INFO",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "CLIENT_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "KU$_10_1_PROXY_VIEW",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "CLIENT_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "KU$_FIND_HIDDEN_CONS_VIEW",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "CON_NUM",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "KU$_FIND_HIDDEN_CONS_VIEW",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "CONSTR_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "KU$_FIND_HIDDEN_CONS_VIEW",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "OWNER_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "KU$_FIND_HIDDEN_CONS_VIEW",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "KU$_FIND_HIDDEN_CONS_VIEW",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "INTCOL_NUM",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "KU$_FIND_SGC_VIEW",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "OBJ_NUM",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "KU$_FIND_SGC_VIEW",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "NUM_COLS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "KU$_FIND_SGC_VIEW",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "INDEX_OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "KU$_FIND_SGC_VIEW",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "INDEX_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "KU$_FIND_SGC_VIEW",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "TABLE_OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "KU$_FIND_SGC_VIEW",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "TABLE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "KU$_FIND_SGC_VIEW",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "COL_LIST",
+    "DATA_TYPE": "KU$_SGI_COL_LIST_T",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "KU$_PROXY_VIEW",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "CLIENT_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "KU$_TRIGGER_VIEW",
+    "COLUMN_ID": 13,
+    "COLUMN_NAME": "DEFINITION",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "PRODUCT_COMPONENT_VERSION",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "PRODUCT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "PRODUCT_COMPONENT_VERSION",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "VERSION",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "PRODUCT_COMPONENT_VERSION",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "STATUS",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_ADVISOR_FINDINGS",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "TASK_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_ADVISOR_FINDINGS",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "TASK_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_ADVISOR_FINDINGS",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "FINDING_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_ADVISOR_FINDINGS",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 11
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_ADVISOR_FINDINGS",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "PARENT",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_ADVISOR_FINDINGS",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "OBJECT_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_ADVISOR_FINDINGS",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "IMPACT_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_ADVISOR_FINDINGS",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "IMPACT",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_ADVISOR_FINDINGS",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "MESSAGE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_ADVISOR_FINDINGS",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "MORE_INFO",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4000
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_ADVISOR_RECOMMENDATIONS",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "FINDING_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_ADVISOR_RECOMMENDATIONS",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "ANNOTATION_STATUS",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 11
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_ALL_TABLES",
+    "COLUMN_ID": 42,
+    "COLUMN_NAME": "ROW_MOVEMENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 8
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_AUDIT_OBJECT",
+    "COLUMN_ID": 18,
+    "COLUMN_NAME": "CLIENT_ID",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_AUDIT_SESSION",
+    "COLUMN_ID": 14,
+    "COLUMN_NAME": "CLIENT_ID",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_AUDIT_STATEMENT",
+    "COLUMN_ID": 22,
+    "COLUMN_NAME": "CLIENT_ID",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_AUDIT_TRAIL",
+    "COLUMN_ID": 29,
+    "COLUMN_NAME": "CLIENT_ID",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_AWS",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "PAGESPACES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_AW_PS",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "MAXPAGES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_DIM_ATTRIBUTES",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "INFERRED",
+    "DATA_TYPE": "CHAR",
+    "DATA_LENGTH": 1
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_JAVA_CLASSES",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "IS_FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_JAVA_FIELDS",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "IS_FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_JAVA_INNERS",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "IS_FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_JAVA_METHODS",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "IS_FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_OBJECT_TABLES",
+    "COLUMN_ID": 42,
+    "COLUMN_NAME": "ROW_MOVEMENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 8
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_PROXIES",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "CLIENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_QUEUE_SCHEDULES",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "PROPAGATION_WINDOW",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPPROP",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "PROPAGATE_COMMENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 80
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "ONAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "CONFLICT_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 10
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "REFERENCE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "SEQUENCE_NO",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "METHOD_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 80
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "FUNCTION_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 92
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "PRIORITY_GROUP",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "RESOLUTION_COMMENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 80
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION_METHOD",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "CONFLICT_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 10
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION_METHOD",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "METHOD_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 80
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "ONAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "CONFLICT_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 10
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "REFERENCE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "METHOD_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 80
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "FUNCTION_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 92
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "PRIORITY_GROUP",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "RESOLVED_DATE",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOLUTION_STATISTICS",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "PRIMARY_KEY_VALUE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 2000
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOL_STATS_CONTROL",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "ONAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOL_STATS_CONTROL",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "CREATED",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOL_STATS_CONTROL",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "STATUS",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 9
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOL_STATS_CONTROL",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "STATUS_UPDATE_DATE",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOL_STATS_CONTROL",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "PURGED_DATE",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOL_STATS_CONTROL",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "LAST_PURGE_START_DATE",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_REPRESOL_STATS_CONTROL",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "LAST_PURGE_END_DATE",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_SCHEDULER_JOBS",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "CLIENT_ID",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_SCHEDULER_JOB_LOG",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "CLIENT_ID",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_SCHEDULER_PROGRAM_ARGS",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "METADATA_ATTRIBUTE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 19
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_SQLJ_TYPES",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "PREDEFINED",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_SQLJ_TYPES",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_SQLJ_TYPE_METHODS",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_TABLES",
+    "COLUMN_ID": 39,
+    "COLUMN_NAME": "ROW_MOVEMENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 8
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_TYPES",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "PREDEFINED",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_TYPES",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "USER_TYPE_METHODS",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "FINAL",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "V_$ADVISOR_PROGRESS",
+    "COLUMN_ID": 13,
+    "COLUMN_NAME": "FINDINGS",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "V_$AW_CALC",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "POOL_NEW_PAGES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "V_$AW_CALC",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "POOL_RECLAIMED_PAGES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "V_$AW_OLAP",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "TEMP_SPACE_PAGES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "V_$AW_OLAP",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "POOL_CHANGED_PAGES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "V_$AW_OLAP",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "POOL_UNCHANGED_PAGES",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "V_$AW_SESSION_INFO",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "CLIENT_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 64
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "_ALL_REPRESOLUTION",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "SNAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "_ALL_REPRESOLUTION",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "ONAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "_ALL_REPRESOLUTION",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "CONFLICT_TYPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 10
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "_ALL_REPRESOLUTION",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "REFERENCE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "_ALL_REPRESOLUTION",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "SEQUENCE_NO",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "_ALL_REPRESOLUTION",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "METHOD_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 80
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "_ALL_REPRESOLUTION",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "FUNCTION_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 92
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "_ALL_REPRESOLUTION",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "PRIORITY_GROUP",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "_ALL_REPRESOLUTION",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "RESOLUTION_COMMENT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 80
+  },
+  {
+    "OWNER": "SYS",
+    "TABLE_NAME": "_ALL_REPRESOLUTION",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "CONFLICT_TYPE_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYSTEM",
+    "TABLE_NAME": "PRODUCT_PRIVS",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "PRODUCT",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYSTEM",
+    "TABLE_NAME": "PRODUCT_PRIVS",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "USERID",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "SYSTEM",
+    "TABLE_NAME": "PRODUCT_PRIVS",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "ATTRIBUTE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 240
+  },
+  {
+    "OWNER": "SYSTEM",
+    "TABLE_NAME": "PRODUCT_PRIVS",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "SCOPE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 240
+  },
+  {
+    "OWNER": "SYSTEM",
+    "TABLE_NAME": "PRODUCT_PRIVS",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "NUMERIC_VALUE",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "SYSTEM",
+    "TABLE_NAME": "PRODUCT_PRIVS",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "CHAR_VALUE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 240
+  },
+  {
+    "OWNER": "SYSTEM",
+    "TABLE_NAME": "PRODUCT_PRIVS",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "DATE_VALUE",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "SYSTEM",
+    "TABLE_NAME": "PRODUCT_PRIVS",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "LONG_VALUE",
+    "DATA_TYPE": "LONG",
+    "DATA_LENGTH": 0
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "ALL_REMOVED_WORKSPACES",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "ALL_REMOVED_WORKSPACES",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "WORKSPACE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "ALL_REMOVED_WORKSPACES",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "WORKSPACE_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "ALL_REMOVED_WORKSPACES",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "PARENT_WORKSPACE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "ALL_REMOVED_WORKSPACES",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "PARENT_WORKSPACE_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "ALL_REMOVED_WORKSPACES",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "CREATETIME",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "ALL_REMOVED_WORKSPACES",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "RETIRETIME",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "ALL_REMOVED_WORKSPACES",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "DESCRIPTION",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1000
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "ALL_REMOVED_WORKSPACES",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "MP_ROOT_WORKSPACE_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "ALL_REMOVED_WORKSPACES",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "CONTINUALLY_REFRESHED",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "ALL_WM_TAB_TRIGGERS",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "TAB_MERGE_WO_REMOVE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "ALL_WM_TAB_TRIGGERS",
+    "COLUMN_ID": 11,
+    "COLUMN_NAME": "TAB_MERGE_W_REMOVE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "ALL_WM_TAB_TRIGGERS",
+    "COLUMN_ID": 12,
+    "COLUMN_NAME": "WSPC_MERGE_WO_REMOVE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "ALL_WM_TAB_TRIGGERS",
+    "COLUMN_ID": 13,
+    "COLUMN_NAME": "WSPC_MERGE_W_REMOVE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "ALL_WORKSPACE_SAVEPOINTS",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "REMOVABLE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "USER_REMOVED_WORKSPACES",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "OWNER",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "USER_REMOVED_WORKSPACES",
+    "COLUMN_ID": 2,
+    "COLUMN_NAME": "WORKSPACE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "USER_REMOVED_WORKSPACES",
+    "COLUMN_ID": 3,
+    "COLUMN_NAME": "WORKSPACE_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "USER_REMOVED_WORKSPACES",
+    "COLUMN_ID": 4,
+    "COLUMN_NAME": "PARENT_WORKSPACE_NAME",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 30
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "USER_REMOVED_WORKSPACES",
+    "COLUMN_ID": 5,
+    "COLUMN_NAME": "PARENT_WORKSPACE_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "USER_REMOVED_WORKSPACES",
+    "COLUMN_ID": 6,
+    "COLUMN_NAME": "CREATETIME",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "USER_REMOVED_WORKSPACES",
+    "COLUMN_ID": 7,
+    "COLUMN_NAME": "RETIRETIME",
+    "DATA_TYPE": "DATE",
+    "DATA_LENGTH": 7
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "USER_REMOVED_WORKSPACES",
+    "COLUMN_ID": 8,
+    "COLUMN_NAME": "DESCRIPTION",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 1000
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "USER_REMOVED_WORKSPACES",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "MP_ROOT_WORKSPACE_ID",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "USER_REMOVED_WORKSPACES",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "CONTINUALLY_REFRESHED",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "USER_WM_TAB_TRIGGERS",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "TAB_MERGE_WO_REMOVE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "USER_WM_TAB_TRIGGERS",
+    "COLUMN_ID": 10,
+    "COLUMN_NAME": "TAB_MERGE_W_REMOVE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "USER_WM_TAB_TRIGGERS",
+    "COLUMN_ID": 11,
+    "COLUMN_NAME": "WSPC_MERGE_WO_REMOVE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "USER_WM_TAB_TRIGGERS",
+    "COLUMN_ID": 12,
+    "COLUMN_NAME": "WSPC_MERGE_W_REMOVE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 4
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "USER_WORKSPACE_SAVEPOINTS",
+    "COLUMN_ID": 9,
+    "COLUMN_NAME": "REMOVABLE",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 3
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "WM$CONF_BASE_HIERARCHY_VIEW",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "VERSION",
+    "DATA_TYPE": "NUMBER",
+    "DATA_LENGTH": 22
+  },
+  {
+    "OWNER": "WMSYS",
+    "TABLE_NAME": "WM$CONF_BASE_NEXTVER_VIEW",
+    "COLUMN_ID": 1,
+    "COLUMN_NAME": "NEXT_VERS",
+    "DATA_TYPE": "VARCHAR2",
+    "DATA_LENGTH": 500
+  }
+]

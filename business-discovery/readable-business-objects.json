@@ -1,0 +1,1648 @@
+[
+  {
+    "kind": "VIEW",
+    "owner": "BIS",
+    "name": "VW_CLIENTE",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "CDPESSOACLI",
+      "NOPESSOACLI",
+      "NOPESSOA",
+      "NOFANTASIA",
+      "NOESTABELECIMENTO",
+      "CDTIPOGRPPESSOA",
+      "CGCCIC",
+      "NRINSEST",
+      "NRINSMUNICIP",
+      "CDPESSOAREPRES",
+      "CDFORMACONHECIMENTO",
+      "DTCADASTRO",
+      "CDUSRCAD",
+      "DTALTERACAO",
+      "CDUSRALT",
+      "CDPROFISSAO",
+      "CDATIVIDADE",
+      "FLGATIVO",
+      "TXTEMAIL",
+      "TXTHOMEPAGE",
+      "CDGRPPESSOA",
+      "FLGATIVOPESSOA",
+      "DTNASC",
+      "SEXO",
+      "FLGCONSUMFINAL",
+      "FLGRETEMISSQN",
+      "NRRG",
+      "FLGNOESTABNF",
+      "FLGICMSART15",
+      "FLGOBRIGACUPOM",
+      "FLGRETEM10833",
+      "FLGRETEM10865",
+      "SENHA",
+      "OBSERVACAO",
+      "NOPAI",
+      "NOMAE",
+      "ORGAORG",
+      "CDESTADOCIVIL",
+      "CDPAISNASC",
+      "CDINSTRUCAO",
+      "NOCONJUGE",
+      "CDREGIAOVENDA",
+      "CDPESSOATRANSP",
+      "CDPORTADOR",
+      "CDTIPOCOBRANCA",
+      "CDCTABANCARIA",
+      "CDTEXTONF",
+      "CDINSTRUCAOTP1",
+      "CDINSTRUCAOTP2",
+      "FLGACEITACONTATO",
+      "FLGAGRUPAFATURA",
+      "CDTIPOPAGTO",
+      "CDCONDPAGTO",
+      "NRFONE",
+      "FLGCARTAOF",
+      "FLGCAUCAO",
+      "CDTIMEFUTEBOL",
+      "NRTABPRECO",
+      "PERCREDUZBASECOMIS",
+      "TPRETENCAOIR",
+      "DTLIBCARTAOF",
+      "DTCONSULTASINTEGRA",
+      "FLGATIVOSINTEGRA",
+      "DTCONSULTACREDITO",
+      "CDREDECOMPRA",
+      "TPFRETEPADRAO",
+      "CDCANALVENDA",
+      "PERCCOMIS",
+      "FLGEQUIFAX",
+      "VLRSALDOFIDELIDADE",
+      "CDPESSOAEMPCAD",
+      "CDESPECIALIZACAO",
+      "CDENTIDADEENSINO",
+      "TPCONTATO",
+      "CDPESSOARESP",
+      "NRSUFRAMA",
+      "CDFIGURATRIBUTARIA",
+      "CDROTAVENDA",
+      "CDROTAENTREGA",
+      "NRDOCPROFISSIONAL",
+      "PERCDESCTABPRECO",
+      "PERCDESCTABPRECO2",
+      "FLGACEITABLOQUETOMAIL",
+      "INDIE",
+      "CDCIDADENASC",
+      "CDCLASSIFICACAOABC",
+      "FLGCOMISSAODOBRADA",
+      "FLGPENDENCIA",
+      "NRIDESTRANGEIRO",
+      "DIAVENCTO",
+      "CDTPFRETE",
+      "URL_SKYPE",
+      "URL_FACEBOOK",
+      "URL_TWITER",
+      "URL_INSTAGRAM",
+      "DTFUNDACAO",
+      "NRDIASENTREVISITAS",
+      "ORDEMROTAVENDA",
+      "FLGFACTORING",
+      "INDCOMERC",
+      "FLGENTGOV",
+      "TPENTGOV"
+    ],
+    "sampleRows": [
+      {
+        "CDPESSOACLI": 536,
+        "NOPESSOACLI": "NELSON SADY ZACHOW",
+        "NOPESSOA": "NELSON SADY ZACHOW",
+        "NOFANTASIA": null,
+        "NOESTABELECIMENTO": null,
+        "CDTIPOGRPPESSOA": "F",
+        "CGCCIC": "19169760934",
+        "NRINSEST": null,
+        "NRINSMUNICIP": null,
+        "CDPESSOAREPRES": 117755,
+        "CDFORMACONHECIMENTO": null,
+        "DTCADASTRO": "1999-11-19T02:00:00.000Z",
+        "CDUSRCAD": 1,
+        "DTALTERACAO": "2012-05-21T18:19:32.000Z",
+        "CDUSRALT": 95135,
+        "CDPROFISSAO": null,
+        "CDATIVIDADE": 2,
+        "FLGATIVO": "N",
+        "TXTEMAIL": null,
+        "TXTHOMEPAGE": null,
+        "CDGRPPESSOA": 86,
+        "FLGATIVOPESSOA": "S",
+        "DTNASC": "1800-01-01T03:06:28.000Z",
+        "SEXO": "F",
+        "FLGCONSUMFINAL": "N",
+        "FLGRETEMISSQN": "N",
+        "NRRG": null,
+        "FLGNOESTABNF": "N",
+        "FLGICMSART15": "N",
+        "FLGOBRIGACUPOM": "N",
+        "FLGRETEM10833": "N",
+        "FLGRETEM10865": "N",
+        "SENHA": null,
+        "OBSERVACAO": null,
+        "NOPAI": null,
+        "NOMAE": null,
+        "ORGAORG": null,
+        "CDESTADOCIVIL": null,
+        "CDPAISNASC": null,
+        "CDINSTRUCAO": null,
+        "NOCONJUGE": null,
+        "CDREGIAOVENDA": 10,
+        "CDPESSOATRANSP": null,
+        "CDPORTADOR": null,
+        "CDTIPOCOBRANCA": null,
+        "CDCTABANCARIA": null,
+        "CDTEXTONF": null,
+        "CDINSTRUCAOTP1": null,
+        "CDINSTRUCAOTP2": null,
+        "FLGACEITACONTATO": "N",
+        "FLGAGRUPAFATURA": "N",
+        "CDTIPOPAGTO": null,
+        "CDCONDPAGTO": null,
+        "NRFONE": "(45) 2223-2387",
+        "FLGCARTAOF": "N",
+        "FLGCAUCAO": "N",
+        "CDTIMEFUTEBOL": null,
+        "NRTABPRECO": null,
+        "PERCREDUZBASECOMIS": 0,
+        "TPRETENCAOIR": "C",
+        "DTLIBCARTAOF": "1800-01-01T03:06:28.000Z",
+        "DTCONSULTASINTEGRA": "1800-01-01T03:06:28.000Z",
+        "FLGATIVOSINTEGRA": "S",
+        "DTCONSULTACREDITO": "1800-01-01T03:06:28.000Z",
+        "CDREDECOMPRA": null,
+        "TPFRETEPADRAO": "F",
+        "CDCANALVENDA": null,
+        "PERCCOMIS": null,
+        "FLGEQUIFAX": "S",
+        "VLRSALDOFIDELIDADE": 0,
+        "CDPESSOAEMPCAD": null,
+        "CDESPECIALIZACAO": null,
+        "CDENTIDADEENSINO": null,
+        "TPCONTATO": "F",
+        "CDPESSOARESP": null,
+        "NRSUFRAMA": null,
+        "CDFIGURATRIBUTARIA": 2,
+        "CDROTAVENDA": null,
+        "CDROTAENTREGA": null,
+        "NRDOCPROFISSIONAL": null,
+        "PERCDESCTABPRECO": 20,
+        "PERCDESCTABPRECO2": 0,
+        "FLGACEITABLOQUETOMAIL": "S",
+        "INDIE": 2,
+        "CDCIDADENASC": null,
+        "CDCLASSIFICACAOABC": null,
+        "FLGCOMISSAODOBRADA": "2",
+        "FLGPENDENCIA": "N",
+        "NRIDESTRANGEIRO": null,
+        "DIAVENCTO": null,
+        "CDTPFRETE": 1,
+        "URL_SKYPE": null,
+        "URL_FACEBOOK": null,
+        "URL_TWITER": null,
+        "URL_INSTAGRAM": null,
+        "DTFUNDACAO": "1800-01-01T03:06:28.000Z",
+        "NRDIASENTREVISITAS": null,
+        "ORDEMROTAVENDA": null,
+        "FLGFACTORING": "S",
+        "INDCOMERC": null,
+        "FLGENTGOV": "N",
+        "TPENTGOV": null
+      }
+    ],
+    "domains": [
+      "clientes",
+      "pedidos_vendas",
+      "itens",
+      "financeiro",
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "VW_CLIENTE",
+    "targetOwner": "BIS",
+    "targetName": "VW_CLIENTE",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "CDPESSOACLI",
+      "NOPESSOACLI",
+      "NOPESSOA",
+      "NOFANTASIA",
+      "NOESTABELECIMENTO",
+      "CDTIPOGRPPESSOA",
+      "CGCCIC",
+      "NRINSEST",
+      "NRINSMUNICIP",
+      "CDPESSOAREPRES",
+      "CDFORMACONHECIMENTO",
+      "DTCADASTRO",
+      "CDUSRCAD",
+      "DTALTERACAO",
+      "CDUSRALT",
+      "CDPROFISSAO",
+      "CDATIVIDADE",
+      "FLGATIVO",
+      "TXTEMAIL",
+      "TXTHOMEPAGE",
+      "CDGRPPESSOA",
+      "FLGATIVOPESSOA",
+      "DTNASC",
+      "SEXO",
+      "FLGCONSUMFINAL",
+      "FLGRETEMISSQN",
+      "NRRG",
+      "FLGNOESTABNF",
+      "FLGICMSART15",
+      "FLGOBRIGACUPOM",
+      "FLGRETEM10833",
+      "FLGRETEM10865",
+      "SENHA",
+      "OBSERVACAO",
+      "NOPAI",
+      "NOMAE",
+      "ORGAORG",
+      "CDESTADOCIVIL",
+      "CDPAISNASC",
+      "CDINSTRUCAO",
+      "NOCONJUGE",
+      "CDREGIAOVENDA",
+      "CDPESSOATRANSP",
+      "CDPORTADOR",
+      "CDTIPOCOBRANCA",
+      "CDCTABANCARIA",
+      "CDTEXTONF",
+      "CDINSTRUCAOTP1",
+      "CDINSTRUCAOTP2",
+      "FLGACEITACONTATO",
+      "FLGAGRUPAFATURA",
+      "CDTIPOPAGTO",
+      "CDCONDPAGTO",
+      "NRFONE",
+      "FLGCARTAOF",
+      "FLGCAUCAO",
+      "CDTIMEFUTEBOL",
+      "NRTABPRECO",
+      "PERCREDUZBASECOMIS",
+      "TPRETENCAOIR",
+      "DTLIBCARTAOF",
+      "DTCONSULTASINTEGRA",
+      "FLGATIVOSINTEGRA",
+      "DTCONSULTACREDITO",
+      "CDREDECOMPRA",
+      "TPFRETEPADRAO",
+      "CDCANALVENDA",
+      "PERCCOMIS",
+      "FLGEQUIFAX",
+      "VLRSALDOFIDELIDADE",
+      "CDPESSOAEMPCAD",
+      "CDESPECIALIZACAO",
+      "CDENTIDADEENSINO",
+      "TPCONTATO",
+      "CDPESSOARESP",
+      "NRSUFRAMA",
+      "CDFIGURATRIBUTARIA",
+      "CDROTAVENDA",
+      "CDROTAENTREGA",
+      "NRDOCPROFISSIONAL",
+      "PERCDESCTABPRECO",
+      "PERCDESCTABPRECO2",
+      "FLGACEITABLOQUETOMAIL",
+      "INDIE",
+      "CDCIDADENASC",
+      "CDCLASSIFICACAOABC",
+      "FLGCOMISSAODOBRADA",
+      "FLGPENDENCIA",
+      "NRIDESTRANGEIRO",
+      "DIAVENCTO",
+      "CDTPFRETE",
+      "URL_SKYPE",
+      "URL_FACEBOOK",
+      "URL_TWITER",
+      "URL_INSTAGRAM",
+      "DTFUNDACAO",
+      "NRDIASENTREVISITAS",
+      "ORDEMROTAVENDA",
+      "FLGFACTORING",
+      "INDCOMERC",
+      "FLGENTGOV",
+      "TPENTGOV"
+    ],
+    "sampleRows": [
+      {
+        "CDPESSOACLI": 536,
+        "NOPESSOACLI": "NELSON SADY ZACHOW",
+        "NOPESSOA": "NELSON SADY ZACHOW",
+        "NOFANTASIA": null,
+        "NOESTABELECIMENTO": null,
+        "CDTIPOGRPPESSOA": "F",
+        "CGCCIC": "19169760934",
+        "NRINSEST": null,
+        "NRINSMUNICIP": null,
+        "CDPESSOAREPRES": 117755,
+        "CDFORMACONHECIMENTO": null,
+        "DTCADASTRO": "1999-11-19T02:00:00.000Z",
+        "CDUSRCAD": 1,
+        "DTALTERACAO": "2012-05-21T18:19:32.000Z",
+        "CDUSRALT": 95135,
+        "CDPROFISSAO": null,
+        "CDATIVIDADE": 2,
+        "FLGATIVO": "N",
+        "TXTEMAIL": null,
+        "TXTHOMEPAGE": null,
+        "CDGRPPESSOA": 86,
+        "FLGATIVOPESSOA": "S",
+        "DTNASC": "1800-01-01T03:06:28.000Z",
+        "SEXO": "F",
+        "FLGCONSUMFINAL": "N",
+        "FLGRETEMISSQN": "N",
+        "NRRG": null,
+        "FLGNOESTABNF": "N",
+        "FLGICMSART15": "N",
+        "FLGOBRIGACUPOM": "N",
+        "FLGRETEM10833": "N",
+        "FLGRETEM10865": "N",
+        "SENHA": null,
+        "OBSERVACAO": null,
+        "NOPAI": null,
+        "NOMAE": null,
+        "ORGAORG": null,
+        "CDESTADOCIVIL": null,
+        "CDPAISNASC": null,
+        "CDINSTRUCAO": null,
+        "NOCONJUGE": null,
+        "CDREGIAOVENDA": 10,
+        "CDPESSOATRANSP": null,
+        "CDPORTADOR": null,
+        "CDTIPOCOBRANCA": null,
+        "CDCTABANCARIA": null,
+        "CDTEXTONF": null,
+        "CDINSTRUCAOTP1": null,
+        "CDINSTRUCAOTP2": null,
+        "FLGACEITACONTATO": "N",
+        "FLGAGRUPAFATURA": "N",
+        "CDTIPOPAGTO": null,
+        "CDCONDPAGTO": null,
+        "NRFONE": "(45) 2223-2387",
+        "FLGCARTAOF": "N",
+        "FLGCAUCAO": "N",
+        "CDTIMEFUTEBOL": null,
+        "NRTABPRECO": null,
+        "PERCREDUZBASECOMIS": 0,
+        "TPRETENCAOIR": "C",
+        "DTLIBCARTAOF": "1800-01-01T03:06:28.000Z",
+        "DTCONSULTASINTEGRA": "1800-01-01T03:06:28.000Z",
+        "FLGATIVOSINTEGRA": "S",
+        "DTCONSULTACREDITO": "1800-01-01T03:06:28.000Z",
+        "CDREDECOMPRA": null,
+        "TPFRETEPADRAO": "F",
+        "CDCANALVENDA": null,
+        "PERCCOMIS": null,
+        "FLGEQUIFAX": "S",
+        "VLRSALDOFIDELIDADE": 0,
+        "CDPESSOAEMPCAD": null,
+        "CDESPECIALIZACAO": null,
+        "CDENTIDADEENSINO": null,
+        "TPCONTATO": "F",
+        "CDPESSOARESP": null,
+        "NRSUFRAMA": null,
+        "CDFIGURATRIBUTARIA": 2,
+        "CDROTAVENDA": null,
+        "CDROTAENTREGA": null,
+        "NRDOCPROFISSIONAL": null,
+        "PERCDESCTABPRECO": 20,
+        "PERCDESCTABPRECO2": 0,
+        "FLGACEITABLOQUETOMAIL": "S",
+        "INDIE": 2,
+        "CDCIDADENASC": null,
+        "CDCLASSIFICACAOABC": null,
+        "FLGCOMISSAODOBRADA": "2",
+        "FLGPENDENCIA": "N",
+        "NRIDESTRANGEIRO": null,
+        "DIAVENCTO": null,
+        "CDTPFRETE": 1,
+        "URL_SKYPE": null,
+        "URL_FACEBOOK": null,
+        "URL_TWITER": null,
+        "URL_INSTAGRAM": null,
+        "DTFUNDACAO": "1800-01-01T03:06:28.000Z",
+        "NRDIASENTREVISITAS": null,
+        "ORDEMROTAVENDA": null,
+        "FLGFACTORING": "S",
+        "INDCOMERC": null,
+        "FLGENTGOV": "N",
+        "TPENTGOV": null
+      }
+    ],
+    "domains": [
+      "clientes",
+      "pedidos_vendas",
+      "itens",
+      "financeiro",
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "ALL_ANNOTATION_TEXT_METADATA",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "OWNER",
+      "TABLE_NAME",
+      "COLUMN_NAME",
+      "MAP_BASE_SCALE",
+      "TEXT_EXPRESSION",
+      "TEXT_ATTRIBUTES"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "notas",
+      "metas"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "ALL_SDO_NETWORK_METADATA",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "OWNER",
+      "NETWORK",
+      "NETWORK_ID",
+      "NETWORK_CATEGORY",
+      "GEOMETRY_TYPE",
+      "NETWORK_TYPE",
+      "NO_OF_HIERARCHY_LEVELS",
+      "NO_OF_PARTITIONS",
+      "LRS_TABLE_NAME",
+      "LRS_GEOM_COLUMN",
+      "NODE_TABLE_NAME",
+      "NODE_GEOM_COLUMN",
+      "NODE_COST_COLUMN",
+      "NODE_PARTITION_COLUMN",
+      "NODE_DURATION_COLUMN",
+      "LINK_TABLE_NAME",
+      "LINK_GEOM_COLUMN",
+      "LINK_DIRECTION",
+      "LINK_COST_COLUMN",
+      "LINK_PARTITION_COLUMN",
+      "LINK_DURATION_COLUMN",
+      "PATH_TABLE_NAME",
+      "PATH_GEOM_COLUMN",
+      "PATH_LINK_TABLE_NAME",
+      "PARTITION_TABLE_NAME",
+      "TOPOLOGY",
+      "USER_DEFINED_DATA",
+      "EXTERNAL_REFERENCES"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "financeiro",
+      "metas"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "USER_ANNOTATION_TEXT_METADATA",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "TABLE_NAME",
+      "COLUMN_NAME",
+      "MAP_BASE_SCALE",
+      "TEXT_EXPRESSION",
+      "TEXT_ATTRIBUTES"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "notas",
+      "metas"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "USER_SDO_NETWORK_METADATA",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "NETWORK",
+      "NETWORK_ID",
+      "NETWORK_CATEGORY",
+      "GEOMETRY_TYPE",
+      "NETWORK_TYPE",
+      "NO_OF_HIERARCHY_LEVELS",
+      "NO_OF_PARTITIONS",
+      "LRS_TABLE_NAME",
+      "LRS_GEOM_COLUMN",
+      "NODE_TABLE_NAME",
+      "NODE_GEOM_COLUMN",
+      "NODE_COST_COLUMN",
+      "NODE_PARTITION_COLUMN",
+      "NODE_DURATION_COLUMN",
+      "LINK_TABLE_NAME",
+      "LINK_GEOM_COLUMN",
+      "LINK_DIRECTION",
+      "LINK_COST_COLUMN",
+      "LINK_PARTITION_COLUMN",
+      "LINK_DURATION_COLUMN",
+      "PATH_TABLE_NAME",
+      "PATH_GEOM_COLUMN",
+      "PATH_LINK_TABLE_NAME",
+      "PARTITION_TABLE_NAME",
+      "TOPOLOGY",
+      "USER_DEFINED_DATA",
+      "EXTERNAL_REFERENCES"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "financeiro",
+      "metas"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "ALL_ANNOTATION_TEXT_METADATA",
+    "targetOwner": "MDSYS",
+    "targetName": "ALL_ANNOTATION_TEXT_METADATA",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "OWNER",
+      "TABLE_NAME",
+      "COLUMN_NAME",
+      "MAP_BASE_SCALE",
+      "TEXT_EXPRESSION",
+      "TEXT_ATTRIBUTES"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "notas",
+      "metas"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "ALL_SDO_NETWORK_METADATA",
+    "targetOwner": "MDSYS",
+    "targetName": "ALL_SDO_NETWORK_METADATA",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "OWNER",
+      "NETWORK",
+      "NETWORK_ID",
+      "NETWORK_CATEGORY",
+      "GEOMETRY_TYPE",
+      "NETWORK_TYPE",
+      "NO_OF_HIERARCHY_LEVELS",
+      "NO_OF_PARTITIONS",
+      "LRS_TABLE_NAME",
+      "LRS_GEOM_COLUMN",
+      "NODE_TABLE_NAME",
+      "NODE_GEOM_COLUMN",
+      "NODE_COST_COLUMN",
+      "NODE_PARTITION_COLUMN",
+      "NODE_DURATION_COLUMN",
+      "LINK_TABLE_NAME",
+      "LINK_GEOM_COLUMN",
+      "LINK_DIRECTION",
+      "LINK_COST_COLUMN",
+      "LINK_PARTITION_COLUMN",
+      "LINK_DURATION_COLUMN",
+      "PATH_TABLE_NAME",
+      "PATH_GEOM_COLUMN",
+      "PATH_LINK_TABLE_NAME",
+      "PARTITION_TABLE_NAME",
+      "TOPOLOGY",
+      "USER_DEFINED_DATA",
+      "EXTERNAL_REFERENCES"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "financeiro",
+      "metas"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "USER_ANNOTATION_TEXT_METADATA",
+    "targetOwner": "MDSYS",
+    "targetName": "USER_ANNOTATION_TEXT_METADATA",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "TABLE_NAME",
+      "COLUMN_NAME",
+      "MAP_BASE_SCALE",
+      "TEXT_EXPRESSION",
+      "TEXT_ATTRIBUTES"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "notas",
+      "metas"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "USER_SDO_NETWORK_METADATA",
+    "targetOwner": "MDSYS",
+    "targetName": "USER_SDO_NETWORK_METADATA",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "NETWORK",
+      "NETWORK_ID",
+      "NETWORK_CATEGORY",
+      "GEOMETRY_TYPE",
+      "NETWORK_TYPE",
+      "NO_OF_HIERARCHY_LEVELS",
+      "NO_OF_PARTITIONS",
+      "LRS_TABLE_NAME",
+      "LRS_GEOM_COLUMN",
+      "NODE_TABLE_NAME",
+      "NODE_GEOM_COLUMN",
+      "NODE_COST_COLUMN",
+      "NODE_PARTITION_COLUMN",
+      "NODE_DURATION_COLUMN",
+      "LINK_TABLE_NAME",
+      "LINK_GEOM_COLUMN",
+      "LINK_DIRECTION",
+      "LINK_COST_COLUMN",
+      "LINK_PARTITION_COLUMN",
+      "LINK_DURATION_COLUMN",
+      "PATH_TABLE_NAME",
+      "PATH_GEOM_COLUMN",
+      "PATH_LINK_TABLE_NAME",
+      "PARTITION_TABLE_NAME",
+      "TOPOLOGY",
+      "USER_DEFINED_DATA",
+      "EXTERNAL_REFERENCES"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "financeiro",
+      "metas"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "ALL_SDO_LRS_METADATA",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "OWNER",
+      "TABLE_NAME",
+      "COLUMN_NAME",
+      "DIM_POS",
+      "DIM_UNIT"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "metas"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "ALL_SDO_TOPO_METADATA",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "OWNER",
+      "TOPOLOGY",
+      "TOPOLOGY_ID",
+      "TOLERANCE",
+      "SRID",
+      "TABLE_OWNER",
+      "TABLE_NAME",
+      "COLUMN_NAME",
+      "TG_LAYER_ID",
+      "TG_LAYER_TYPE",
+      "TG_LAYER_LEVEL",
+      "CHILD_LAYER_ID",
+      "NODE_SEQUENCE",
+      "EDGE_SEQUENCE",
+      "FACE_SEQUENCE",
+      "TG_SEQUENCE",
+      "DIGITS_RIGHT_OF_DECIMAL"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "metas"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "USER_SDO_LRS_METADATA",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "TABLE_NAME",
+      "COLUMN_NAME",
+      "DIM_POS",
+      "DIM_UNIT"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "metas"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "USER_SDO_TOPO_METADATA",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "OWNER",
+      "TOPOLOGY",
+      "TOPOLOGY_ID",
+      "TOLERANCE",
+      "SRID",
+      "TABLE_SCHEMA",
+      "TABLE_NAME",
+      "COLUMN_NAME",
+      "TG_LAYER_ID",
+      "TG_LAYER_TYPE",
+      "TG_LAYER_LEVEL",
+      "CHILD_LAYER_ID",
+      "NODE_SEQUENCE",
+      "EDGE_SEQUENCE",
+      "FACE_SEQUENCE",
+      "TG_SEQUENCE",
+      "DIGITS_RIGHT_OF_DECIMAL"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "metas"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "ALL_PROPAGATION",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "PROPAGATION_NAME",
+      "SOURCE_QUEUE_OWNER",
+      "SOURCE_QUEUE_NAME",
+      "DESTINATION_QUEUE_OWNER",
+      "DESTINATION_QUEUE_NAME",
+      "DESTINATION_DBLINK",
+      "RULE_SET_OWNER",
+      "RULE_SET_NAME",
+      "NEGATIVE_RULE_SET_OWNER",
+      "NEGATIVE_RULE_SET_NAME",
+      "QUEUE_TO_QUEUE",
+      "STATUS",
+      "ERROR_MESSAGE",
+      "ERROR_DATE"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "financeiro"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "ALL_REPRESOLUTION",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "SNAME",
+      "ONAME",
+      "CONFLICT_TYPE",
+      "REFERENCE_NAME",
+      "SEQUENCE_NO",
+      "METHOD_NAME",
+      "FUNCTION_NAME",
+      "PRIORITY_GROUP",
+      "RESOLUTION_COMMENT"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "ALL_REPRESOLUTION_METHOD",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "CONFLICT_TYPE",
+      "METHOD_NAME"
+    ],
+    "sampleRows": [
+      {
+        "CONFLICT_TYPE": "UPDATE",
+        "METHOD_NAME": "ADDITIVE"
+      }
+    ],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "ALL_REPRESOLUTION_STATISTICS",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "SNAME",
+      "ONAME",
+      "CONFLICT_TYPE",
+      "REFERENCE_NAME",
+      "METHOD_NAME",
+      "FUNCTION_NAME",
+      "PRIORITY_GROUP",
+      "RESOLVED_DATE",
+      "PRIMARY_KEY_VALUE"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "ALL_REPRESOL_STATS_CONTROL",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "SNAME",
+      "ONAME",
+      "CREATED",
+      "STATUS",
+      "STATUS_UPDATE_DATE",
+      "PURGED_DATE",
+      "LAST_PURGE_START_DATE",
+      "LAST_PURGE_END_DATE"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "KU$_FIND_HIDDEN_CONS_VIEW",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "CON_NUM",
+      "CONSTR_NAME",
+      "OWNER_NAME",
+      "TABLE_NAME",
+      "INTCOL_NUM"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "financeiro"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "PRODUCT_COMPONENT_VERSION",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "PRODUCT",
+      "VERSION",
+      "STATUS"
+    ],
+    "sampleRows": [
+      {
+        "PRODUCT": "NLSRTL ",
+        "VERSION": "10.2.0.4.0",
+        "STATUS": "Production"
+      }
+    ],
+    "domains": [
+      "itens"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "USER_ADVISOR_FINDINGS",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "TASK_ID",
+      "TASK_NAME",
+      "FINDING_ID",
+      "TYPE",
+      "PARENT",
+      "OBJECT_ID",
+      "IMPACT_TYPE",
+      "IMPACT",
+      "MESSAGE",
+      "MORE_INFO"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "financeiro"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "USER_REPRESOLUTION",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "ONAME",
+      "CONFLICT_TYPE",
+      "REFERENCE_NAME",
+      "SEQUENCE_NO",
+      "METHOD_NAME",
+      "FUNCTION_NAME",
+      "PRIORITY_GROUP",
+      "RESOLUTION_COMMENT"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "USER_REPRESOLUTION_METHOD",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "CONFLICT_TYPE",
+      "METHOD_NAME"
+    ],
+    "sampleRows": [
+      {
+        "CONFLICT_TYPE": "UPDATE",
+        "METHOD_NAME": "ADDITIVE"
+      }
+    ],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "USER_REPRESOLUTION_STATISTICS",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "ONAME",
+      "CONFLICT_TYPE",
+      "REFERENCE_NAME",
+      "METHOD_NAME",
+      "FUNCTION_NAME",
+      "PRIORITY_GROUP",
+      "RESOLVED_DATE",
+      "PRIMARY_KEY_VALUE"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "USER_REPRESOL_STATS_CONTROL",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "ONAME",
+      "CREATED",
+      "STATUS",
+      "STATUS_UPDATE_DATE",
+      "PURGED_DATE",
+      "LAST_PURGE_START_DATE",
+      "LAST_PURGE_END_DATE"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYSTEM",
+    "name": "PRODUCT_PRIVS",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "PRODUCT",
+      "USERID",
+      "ATTRIBUTE",
+      "SCOPE",
+      "NUMERIC_VALUE",
+      "CHAR_VALUE",
+      "DATE_VALUE",
+      "LONG_VALUE"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "itens"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "ALL_PROPAGATION",
+    "targetOwner": "SYS",
+    "targetName": "ALL_PROPAGATION",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "PROPAGATION_NAME",
+      "SOURCE_QUEUE_OWNER",
+      "SOURCE_QUEUE_NAME",
+      "DESTINATION_QUEUE_OWNER",
+      "DESTINATION_QUEUE_NAME",
+      "DESTINATION_DBLINK",
+      "RULE_SET_OWNER",
+      "RULE_SET_NAME",
+      "NEGATIVE_RULE_SET_OWNER",
+      "NEGATIVE_RULE_SET_NAME",
+      "QUEUE_TO_QUEUE",
+      "STATUS",
+      "ERROR_MESSAGE",
+      "ERROR_DATE"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "financeiro"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "ALL_REPRESOLUTION",
+    "targetOwner": "SYS",
+    "targetName": "ALL_REPRESOLUTION",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "SNAME",
+      "ONAME",
+      "CONFLICT_TYPE",
+      "REFERENCE_NAME",
+      "SEQUENCE_NO",
+      "METHOD_NAME",
+      "FUNCTION_NAME",
+      "PRIORITY_GROUP",
+      "RESOLUTION_COMMENT"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "ALL_REPRESOLUTION_METHOD",
+    "targetOwner": "SYS",
+    "targetName": "ALL_REPRESOLUTION_METHOD",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "CONFLICT_TYPE",
+      "METHOD_NAME"
+    ],
+    "sampleRows": [
+      {
+        "CONFLICT_TYPE": "UPDATE",
+        "METHOD_NAME": "ADDITIVE"
+      }
+    ],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "ALL_REPRESOLUTION_STATISTICS",
+    "targetOwner": "SYS",
+    "targetName": "ALL_REPRESOLUTION_STATISTICS",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "SNAME",
+      "ONAME",
+      "CONFLICT_TYPE",
+      "REFERENCE_NAME",
+      "METHOD_NAME",
+      "FUNCTION_NAME",
+      "PRIORITY_GROUP",
+      "RESOLVED_DATE",
+      "PRIMARY_KEY_VALUE"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "ALL_REPRESOL_STATS_CONTROL",
+    "targetOwner": "SYS",
+    "targetName": "ALL_REPRESOL_STATS_CONTROL",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "SNAME",
+      "ONAME",
+      "CREATED",
+      "STATUS",
+      "STATUS_UPDATE_DATE",
+      "PURGED_DATE",
+      "LAST_PURGE_START_DATE",
+      "LAST_PURGE_END_DATE"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "ALL_SDO_LRS_METADATA",
+    "targetOwner": "MDSYS",
+    "targetName": "ALL_SDO_LRS_METADATA",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "OWNER",
+      "TABLE_NAME",
+      "COLUMN_NAME",
+      "DIM_POS",
+      "DIM_UNIT"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "metas"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "ALL_SDO_TOPO_METADATA",
+    "targetOwner": "MDSYS",
+    "targetName": "ALL_SDO_TOPO_METADATA",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "OWNER",
+      "TOPOLOGY",
+      "TOPOLOGY_ID",
+      "TOLERANCE",
+      "SRID",
+      "TABLE_OWNER",
+      "TABLE_NAME",
+      "COLUMN_NAME",
+      "TG_LAYER_ID",
+      "TG_LAYER_TYPE",
+      "TG_LAYER_LEVEL",
+      "CHILD_LAYER_ID",
+      "NODE_SEQUENCE",
+      "EDGE_SEQUENCE",
+      "FACE_SEQUENCE",
+      "TG_SEQUENCE",
+      "DIGITS_RIGHT_OF_DECIMAL"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "metas"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "PRODUCT_COMPONENT_VERSION",
+    "targetOwner": "SYS",
+    "targetName": "PRODUCT_COMPONENT_VERSION",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "PRODUCT",
+      "VERSION",
+      "STATUS"
+    ],
+    "sampleRows": [
+      {
+        "PRODUCT": "NLSRTL ",
+        "VERSION": "10.2.0.4.0",
+        "STATUS": "Production"
+      }
+    ],
+    "domains": [
+      "itens"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "PRODUCT_PROFILE",
+    "targetOwner": "SYSTEM",
+    "targetName": "PRODUCT_PRIVS",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "PRODUCT",
+      "USERID",
+      "ATTRIBUTE",
+      "SCOPE",
+      "NUMERIC_VALUE",
+      "CHAR_VALUE",
+      "DATE_VALUE",
+      "LONG_VALUE"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "itens"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "PRODUCT_USER_PROFILE",
+    "targetOwner": "SYSTEM",
+    "targetName": "PRODUCT_PRIVS",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "PRODUCT",
+      "USERID",
+      "ATTRIBUTE",
+      "SCOPE",
+      "NUMERIC_VALUE",
+      "CHAR_VALUE",
+      "DATE_VALUE",
+      "LONG_VALUE"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "itens"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "USER_ADVISOR_FINDINGS",
+    "targetOwner": "SYS",
+    "targetName": "USER_ADVISOR_FINDINGS",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "TASK_ID",
+      "TASK_NAME",
+      "FINDING_ID",
+      "TYPE",
+      "PARENT",
+      "OBJECT_ID",
+      "IMPACT_TYPE",
+      "IMPACT",
+      "MESSAGE",
+      "MORE_INFO"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "financeiro"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "USER_REPRESOLUTION",
+    "targetOwner": "SYS",
+    "targetName": "USER_REPRESOLUTION",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "ONAME",
+      "CONFLICT_TYPE",
+      "REFERENCE_NAME",
+      "SEQUENCE_NO",
+      "METHOD_NAME",
+      "FUNCTION_NAME",
+      "PRIORITY_GROUP",
+      "RESOLUTION_COMMENT"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "USER_REPRESOLUTION_METHOD",
+    "targetOwner": "SYS",
+    "targetName": "USER_REPRESOLUTION_METHOD",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "CONFLICT_TYPE",
+      "METHOD_NAME"
+    ],
+    "sampleRows": [
+      {
+        "CONFLICT_TYPE": "UPDATE",
+        "METHOD_NAME": "ADDITIVE"
+      }
+    ],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "USER_REPRESOLUTION_STATISTICS",
+    "targetOwner": "SYS",
+    "targetName": "USER_REPRESOLUTION_STATISTICS",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "ONAME",
+      "CONFLICT_TYPE",
+      "REFERENCE_NAME",
+      "METHOD_NAME",
+      "FUNCTION_NAME",
+      "PRIORITY_GROUP",
+      "RESOLVED_DATE",
+      "PRIMARY_KEY_VALUE"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "USER_REPRESOL_STATS_CONTROL",
+    "targetOwner": "SYS",
+    "targetName": "USER_REPRESOL_STATS_CONTROL",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "ONAME",
+      "CREATED",
+      "STATUS",
+      "STATUS_UPDATE_DATE",
+      "PURGED_DATE",
+      "LAST_PURGE_START_DATE",
+      "LAST_PURGE_END_DATE"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "vendedores"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "USER_SDO_LRS_METADATA",
+    "targetOwner": "MDSYS",
+    "targetName": "USER_SDO_LRS_METADATA",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "TABLE_NAME",
+      "COLUMN_NAME",
+      "DIM_POS",
+      "DIM_UNIT"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "metas"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "USER_SDO_TOPO_METADATA",
+    "targetOwner": "MDSYS",
+    "targetName": "USER_SDO_TOPO_METADATA",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "OWNER",
+      "TOPOLOGY",
+      "TOPOLOGY_ID",
+      "TOLERANCE",
+      "SRID",
+      "TABLE_SCHEMA",
+      "TABLE_NAME",
+      "COLUMN_NAME",
+      "TG_LAYER_ID",
+      "TG_LAYER_TYPE",
+      "TG_LAYER_LEVEL",
+      "CHILD_LAYER_ID",
+      "NODE_SEQUENCE",
+      "EDGE_SEQUENCE",
+      "FACE_SEQUENCE",
+      "TG_SEQUENCE",
+      "DIGITS_RIGHT_OF_DECIMAL"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "metas"
+    ]
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "USER_SQLSET_DEFINITIONS",
+    "targetOwner": "SYS",
+    "targetName": "USER_SQLSET",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "NAME",
+      "ID",
+      "DESCRIPTION",
+      "CREATED",
+      "LAST_MODIFIED",
+      "STATEMENT_COUNT"
+    ],
+    "sampleRows": [],
+    "domains": [
+      "financeiro"
+    ]
+  },
+  {
+    "kind": "VIEW",
+    "owner": "WMSYS",
+    "name": "ALL_REMOVED_WORKSPACES",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "OWNER",
+      "WORKSPACE_NAME",
+      "WORKSPACE_ID",
+      "PARENT_WORKSPACE_NAME",
+      "PARENT_WORKSPACE_ID",
+      "CREATETIME",
+      "RETIRETIME",
+      "DESCRIPTION",
+      "MP_ROOT_WORKSPACE_ID",
+      "CONTINUALLY_REFRESHED"
+    ],
+    "sampleRows": [],
+    "domains": []
+  },
+  {
+    "kind": "VIEW",
+    "owner": "WMSYS",
+    "name": "USER_REMOVED_WORKSPACES",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "OWNER",
+      "WORKSPACE_NAME",
+      "WORKSPACE_ID",
+      "PARENT_WORKSPACE_NAME",
+      "PARENT_WORKSPACE_ID",
+      "CREATETIME",
+      "RETIRETIME",
+      "DESCRIPTION",
+      "MP_ROOT_WORKSPACE_ID",
+      "CONTINUALLY_REFRESHED"
+    ],
+    "sampleRows": [],
+    "domains": []
+  },
+  {
+    "kind": "VIEW",
+    "owner": "WMSYS",
+    "name": "WM$CONF_BASE_HIERARCHY_VIEW",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "VERSION"
+    ],
+    "sampleRows": [],
+    "domains": []
+  },
+  {
+    "kind": "VIEW",
+    "owner": "WMSYS",
+    "name": "WM$CONF_BASE_NEXTVER_VIEW",
+    "status": "VALID",
+    "readable": true,
+    "columns": [
+      "NEXT_VERS"
+    ],
+    "sampleRows": [],
+    "domains": []
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "ALL_REMOVED_WORKSPACES",
+    "targetOwner": "WMSYS",
+    "targetName": "ALL_REMOVED_WORKSPACES",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "OWNER",
+      "WORKSPACE_NAME",
+      "WORKSPACE_ID",
+      "PARENT_WORKSPACE_NAME",
+      "PARENT_WORKSPACE_ID",
+      "CREATETIME",
+      "RETIRETIME",
+      "DESCRIPTION",
+      "MP_ROOT_WORKSPACE_ID",
+      "CONTINUALLY_REFRESHED"
+    ],
+    "sampleRows": [],
+    "domains": []
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "USER_REMOVED_WORKSPACES",
+    "targetOwner": "WMSYS",
+    "targetName": "USER_REMOVED_WORKSPACES",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "OWNER",
+      "WORKSPACE_NAME",
+      "WORKSPACE_ID",
+      "PARENT_WORKSPACE_NAME",
+      "PARENT_WORKSPACE_ID",
+      "CREATETIME",
+      "RETIRETIME",
+      "DESCRIPTION",
+      "MP_ROOT_WORKSPACE_ID",
+      "CONTINUALLY_REFRESHED"
+    ],
+    "sampleRows": [],
+    "domains": []
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "WM$CONF_BASE_HIERARCHY_VIEW",
+    "targetOwner": "WMSYS",
+    "targetName": "WM$CONF_BASE_HIERARCHY_VIEW",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "VERSION"
+    ],
+    "sampleRows": [],
+    "domains": []
+  },
+  {
+    "kind": "SYNONYM",
+    "owner": "PUBLIC",
+    "name": "WM$CONF_BASE_NEXTVER_VIEW",
+    "targetOwner": "WMSYS",
+    "targetName": "WM$CONF_BASE_NEXTVER_VIEW",
+    "dbLink": null,
+    "readable": true,
+    "columns": [
+      "NEXT_VERS"
+    ],
+    "sampleRows": [],
+    "domains": []
+  }
+]

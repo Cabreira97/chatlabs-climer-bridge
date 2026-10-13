@@ -1,0 +1,1034 @@
+[
+  {
+    "OWNER": "BIS",
+    "OBJECT_NAME": "VW_CLIENTE",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "DMSYS",
+    "OBJECT_NAME": "DM_USER_MODELS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_CUBE_AGG_LEVELS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_CUBE_AGG_MEASURES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_CUBE_AGG_PLANS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_CUBE_ENABLED_HIERCOMBO",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_CUBE_ENABLED_VIEWS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_DIM_ENABLED_VIEWS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_LOAD_CUBES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_LOAD_CUBE_AGG_LEVELS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_LOAD_CUBE_AGG_MEASURES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_LOAD_CUBE_DIMS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_LOAD_CUBE_FILT",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_LOAD_CUBE_MEAS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_LOAD_CUBE_PARM",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_LOAD_CUBE_SEGWIDTH",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_LOAD_DIM",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_LOAD_DIM_FILT",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$AW_LOAD_DIM_PARM",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP1_CUBES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UCATALOGS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UCATALOG_ENTITY_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UCUBES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UCUBE_DIM_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UCUBE_MEASURES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UCUBE_MEASURE_MAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UCUBE_MEAS_DIM_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UDIMENSIONS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UDIM_ATTRIBUTES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UDIM_ATTR_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UDIM_HIERARCHIES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UDIM_HIERS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UDIM_HIER_LEVEL_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UDIM_LEVELS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UDIM_LEVEL_ATTRIBUTES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UDIM_LEVEL_ATTR_MAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UENTITY_DESC_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UENTITY_EXT_PARMS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UENTITY_PARAMETERS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UFACT_LEVEL_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UFACT_TABLE_GID",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UHIERDIMS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UHIERDIM_KEYCOL_MAP",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UHIER_CUSTOM_SORT",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2UJOIN_KEY_COLUMN_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2ULEVEL_KEY_COL_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2ULISTDIMS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AGGREGATION_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AWS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AWVIEWCOLS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AWVIEWS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AW_ATTRIBUTES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AW_CATALOGS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AW_CATALOG_MEASURES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AW_CUBES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AW_CUBE_AGG_LVL",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AW_CUBE_AGG_MEAS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AW_CUBE_AGG_OP",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AW_CUBE_AGG_SPECS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AW_CUBE_DIM_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AW_CUBE_MEASURES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AW_DIMENSIONS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AW_DIM_HIER_LVL_ORD",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AW_DIM_LEVELS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AW_PHYS_OBJ",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_AW_PHYS_OBJ_PROP",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_CATALOGS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_CATALOG_ENTITY_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_CUBES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_CUBE_DIM_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_CUBE_MEASURES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_CUBE_MEASURE_MAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_CUBE_MEAS_DIM_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_DIMENSIONS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_DIM_ATTRIBUTES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_DIM_ATTR_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_DIM_HIERARCHIES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_DIM_HIER_LEVEL_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_DIM_LEVELS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_DIM_LEVELS_KEYMAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_DIM_LEVEL_ATTRIBUTES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_DIM_LEVEL_ATTR_MAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_ENTITY_DESC_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_FACTTBLFCTMAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_FACTTBLKEYMAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_FACT_LEVEL_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_FACT_TABLE_GID",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_HIER_CUSTOM_SORT",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_JOIN_KEY_COLUMN_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_LEVEL_KEY_COL_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_MR_MEASDIMVIEW",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP2_RUFCTTBLKYMAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP9I1_HIER_DIMENSIONS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP9I2_HIER_DIMENSIONS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAPMR_ATTRIBUTES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAPMR_DIMENSIONS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAPMR_DIM_ATTRIBUTES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAPMR_DIM_LEVELS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAPMR_DIM_LEVELS_KEYMAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAPMR_FACTTBLFCTMAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAPMR_FACTTBLKEYMAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_CATALOGS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_CATALOG_ENTITY_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_COLUMNS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_CUBES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_CUBE_DIM_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_CUBE_MEASURES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_CUBE_MEASURE_DIM_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_CUBE_MEASURE_MAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_DESCRIPTORS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_DESCRIPTOR_TYPES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_DIMENSIONS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_DIM_ATTRIBUTES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_DIM_ATTR_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_DIM_HIERARCHIES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_DIM_HIER_LEVEL_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_DIM_LEVELS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_DIM_LEVEL_ATTRIBUTES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_DIM_LEVEL_ATTR_MAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_ENTITY_DESC_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_FACT_LEVEL_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_FOREIGN_KEYS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_FUNCTIONS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_FUNCTION_ARGUMENTS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_FUNCTION_PARAMETERS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_FUNCTION_USAGES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_JOIN_KEY_COLUMN_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_KEYS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_KEY_COLUMN_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_LEVEL_KEY_COLUMN_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ALL$OLAP_TABLES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$MRALL_CWM1_AGGOP",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$MRALL_CWM1_AGGORD",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$MRALL_ENTITY_EXT_PARMS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$MRALL_ENTITY_PARAMETERS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP1_FACTTBLFCTMAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP1_FACTTBLKEYMAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP1_POP_CUBES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP1_POP_DIMENSIONS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_AGG_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_AWVIEWCOLS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_AWVIEWS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_CATALOGS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_CATALOG_ENTITY_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_CUBE_MEASURES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_DESCRIPTORS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_DIM_ATTRIBUTES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_DIM_HIERS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_DIM_HIER_LEVEL_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_DIM_LEVEL_ATTR_MAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_ENTITY_DESC_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_FACTTBLFCTMAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_FACTTBLKEYMAPS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_HIERDIMS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_HIERDIMS_CC",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_HIERDIM_KEYCOL_MAP",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_HIER_CUSTOM_SORT",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_JOIN_KEY_COL_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_LISTDIMS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_LISTDIMS_CC",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_POP_CUBES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "MRV$OLAP2_POP_DIMENSIONS",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ODM$OLAP2UDIM_HIER_LEVEL_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ODM$OLAP2UFACT_LEVEL_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ODM$OLAP2UJOIN_KEY_COLUMN_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ODM$OLAP2ULEVEL_KEY_COL_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ODM$OLAP2_DIM_HIER_LEVEL_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ODM$OLAP2_JOIN_KEY_COLUMN_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "ODM$OLAP2_LEVEL_KEY_COL_USES",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "OLAP_SYS_AW_ACCESS_CUBE_VIEW",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "OLAP_SYS_AW_ACCESS_DIM_VIEW",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  },
+  {
+    "OWNER": "OLAPSYS",
+    "OBJECT_NAME": "OLAP_SYS_AW_ENABLE_ACCESS_VIEW",
+    "OBJECT_TYPE": "VIEW",
+    "STATUS": "VALID"
+  }
+]

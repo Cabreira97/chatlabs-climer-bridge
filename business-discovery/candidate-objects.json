@@ -1,0 +1,200 @@
+[
+  {
+    "kind": "VIEW",
+    "owner": "BIS",
+    "name": "VW_CLIENTE",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "ALL_ANNOTATION_TEXT_METADATA",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "ALL_SDO_GEOM_METADATA",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "ALL_SDO_INDEX_METADATA",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "ALL_SDO_LRS_METADATA",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "ALL_SDO_NETWORK_METADATA",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "ALL_SDO_TOPO_METADATA",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "MY_SDO_INDEX_METADATA",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "USER_ANNOTATION_TEXT_METADATA",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "USER_SDO_GEOM_METADATA",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "USER_SDO_INDEX_METADATA",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "USER_SDO_LRS_METADATA",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "USER_SDO_NETWORK_METADATA",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "MDSYS",
+    "name": "USER_SDO_TOPO_METADATA",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "ALL_PROPAGATION",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "ALL_REPRESOLUTION",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "ALL_REPRESOLUTION_METHOD",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "ALL_REPRESOLUTION_STATISTICS",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "ALL_REPRESOL_STATS_CONTROL",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "KU$_FIND_HIDDEN_CONS_VIEW",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "KU$_FIND_SGC_VIEW",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "PRODUCT_COMPONENT_VERSION",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "USER_ADVISOR_FINDINGS",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "USER_REPRESOLUTION",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "USER_REPRESOLUTION_METHOD",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "USER_REPRESOLUTION_STATISTICS",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "USER_REPRESOL_STATS_CONTROL",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYS",
+    "name": "_ALL_REPRESOLUTION",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "SYSTEM",
+    "name": "PRODUCT_PRIVS",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "WMSYS",
+    "name": "ALL_REMOVED_WORKSPACES",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "WMSYS",
+    "name": "USER_REMOVED_WORKSPACES",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "WMSYS",
+    "name": "WM$CONF_BASE_HIERARCHY_VIEW",
+    "status": "VALID"
+  },
+  {
+    "kind": "VIEW",
+    "owner": "WMSYS",
+    "name": "WM$CONF_BASE_NEXTVER_VIEW",
+    "status": "VALID"
+  }
+]
