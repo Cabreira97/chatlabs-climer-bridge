@@ -3,6 +3,7 @@ require('dotenv').config();
 const express = require('express');
 const crypto = require('crypto');
 const oracledb = require('oracledb');
+const { Pool } = require('pg');
 
 oracledb.initOracleClient();
 
@@ -13,6 +14,7 @@ const connectString =
   `${process.env.ORACLE_HOST}:${process.env.ORACLE_PORT}/${process.env.ORACLE_SERVICE}`;
 
 let pool;
+const neonPool = new Pool({ connectionString: process.env.DATABASE_URL, max: 2 });
 
 const CLIENT_FIELDS = `
   CDPESSOACLI,
@@ -226,6 +228,21 @@ function safeCompare(a, b) {
 
 app.use(express.json());
 
+// Record route templates only; URL parameters, query strings and API keys stay out of logs.
+app.use((req, res, next) => {
+  res.on('finish', () => {
+    console.log(JSON.stringify({
+      event: 'bridge.http.access',
+      at: new Date().toISOString(),
+      method: req.method,
+      route: req.route?.path || '(unmatched)',
+      status: res.statusCode,
+      origin: req.socket.remoteAddress || null
+    }));
+  });
+  next();
+});
+
 app.use((req, res, next) => {
   if (req.path === '/health') {
     return next();
@@ -250,7 +267,11 @@ app.use((req, res, next) => {
 });
 
 app.get('/health', async (req, res) => {
+  let lastSuccessfulSync = null;
   try {
+    const latest = await neonPool.query(`SELECT finished_at FROM climer.sync_runs
+      WHERE status='SUCCESS' ORDER BY finished_at DESC LIMIT 1`);
+    lastSuccessfulSync = latest.rows[0]?.finished_at || null;
     await withConnection(async connection => {
       await connection.execute(
         `SELECT 1 FROM DUAL`
@@ -260,16 +281,18 @@ app.get('/health', async (req, res) => {
     res.json({
       ok: true,
       service: 'climer-bridge',
+      lastSuccessfulSync,
       oracle: {
         connected: true
       }
     });
 
   } catch (err) {
-    console.error(err);
+    console.error('Health check failed:', err.code || err.name || 'ERROR');
 
     res.status(503).json({
       ok: false,
+      lastSuccessfulSync,
       oracle: {
         connected: false
       }
