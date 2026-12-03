@@ -1,5 +1,14 @@
 const config = require('./config');
 
+try {
+  config.validate();
+} catch (error) {
+  console.error(`❌ ${error.message}`);
+  process.exit(1);
+}
+
+const API_KEY = config.apiKey;
+
 const express = require('express');
 const crypto = require('crypto');
 const oracledb = require('oracledb');
@@ -185,9 +194,7 @@ function mapCliente(row) {
 
 async function initOracle() {
   pool = await oracledb.createPool({
-    user: config.oracle.user,
-    password: config.oracle.password,
-    connectString: config.oracle.connectString,
+    ...config.oracle,
     poolMin: 1,
     poolMax: 5,
     poolIncrement: 1,
@@ -251,7 +258,7 @@ app.use((req, res, next) => {
   if (
     !safeCompare(
       apiKey,
-      config.apiKey
+      API_KEY
     )
   ) {
     return res.status(401).json({
@@ -684,16 +691,6 @@ app.get(
 );
 
 async function start() {
-  try {
-    config.apiKey;
-    config.databaseUrl;
-    config.oracle;
-  } catch (error) {
-    console.error(`❌ ${error.message}`);
-
-    process.exit(1);
-  }
-
   try {
     await initOracle();
 

@@ -9,9 +9,7 @@ async function run() {
 
   try {
     connection = await oracledb.getConnection({
-      user: config.oracle.user,
-      password: config.oracle.password,
-      connectString: config.oracle.connectString
+      ...config.oracle,
     });
 
     console.log('');
