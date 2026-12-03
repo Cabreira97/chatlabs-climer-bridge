@@ -42,10 +42,10 @@ module.exports = {
       service: required('ORACLE_SERVICE'),
     };
   },
-  // Valida de uma vez o que a API e o sync precisam. Lança no primeiro faltante.
+  // Valida de uma vez o que a API precisa. Lança no primeiro faltante.
+  // DATABASE_URL não entra: só o sync (opcional) usa o Postgres.
   validate() {
     void this.apiKey;
-    void this.databaseUrl;
     void this.oracle;
   },
 };
