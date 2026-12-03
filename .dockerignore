@@ -1,0 +1,12 @@
+node_modules
+.git
+.env
+.env.*
+!.env.example
+discovery
+business-discovery
+docs
+tests
+systemd
+server-v1-backup.js
+*.md

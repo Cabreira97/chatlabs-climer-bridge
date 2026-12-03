@@ -1,4 +1,4 @@
-require('dotenv').config();
+const config = require('./config');
 
 const express = require('express');
 const crypto = require('crypto');
@@ -8,13 +8,10 @@ const { Pool } = require('pg');
 oracledb.initOracleClient();
 
 const app = express();
-const PORT = Number(process.env.PORT || 3000);
-
-const connectString =
-  `${process.env.ORACLE_HOST}:${process.env.ORACLE_PORT}/${process.env.ORACLE_SERVICE}`;
+const PORT = config.port;
 
 let pool;
-const neonPool = new Pool({ connectionString: process.env.DATABASE_URL, max: 2 });
+const neonPool = new Pool({ connectionString: config.databaseUrl, max: 2 });
 
 const CLIENT_FIELDS = `
   CDPESSOACLI,
@@ -188,9 +185,9 @@ function mapCliente(row) {
 
 async function initOracle() {
   pool = await oracledb.createPool({
-    user: process.env.ORACLE_USER,
-    password: process.env.ORACLE_PASSWORD,
-    connectString,
+    user: config.oracle.user,
+    password: config.oracle.password,
+    connectString: config.oracle.connectString,
     poolMin: 1,
     poolMax: 5,
     poolIncrement: 1,
@@ -254,7 +251,7 @@ app.use((req, res, next) => {
   if (
     !safeCompare(
       apiKey,
-      process.env.API_KEY
+      config.apiKey
     )
   ) {
     return res.status(401).json({
@@ -687,10 +684,12 @@ app.get(
 );
 
 async function start() {
-  if (!process.env.API_KEY) {
-    console.error(
-      '❌ API_KEY não configurada'
-    );
+  try {
+    config.apiKey;
+    config.databaseUrl;
+    config.oracle;
+  } catch (error) {
+    console.error(`❌ ${error.message}`);
 
     process.exit(1);
   }

@@ -1,4 +1,4 @@
-require('dotenv').config();
+const config = require('./config');
 
 const oracledb = require('oracledb');
 
@@ -41,10 +41,9 @@ async function main() {
 
   try {
     conn = await oracledb.getConnection({
-      user: process.env.ORACLE_USER,
-      password: process.env.ORACLE_PASSWORD,
-      connectString:
-        `${process.env.ORACLE_HOST}:${process.env.ORACLE_PORT}/${process.env.ORACLE_SERVICE}`
+      user: config.oracle.user,
+      password: config.oracle.password,
+      connectString: config.oracle.connectString
     });
 
     console.log('');
