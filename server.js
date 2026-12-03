@@ -12,7 +12,6 @@ const API_KEY = config.apiKey;
 const express = require('express');
 const crypto = require('crypto');
 const oracledb = require('oracledb');
-const { Pool } = require('pg');
 
 oracledb.initOracleClient();
 
@@ -20,7 +19,6 @@ const app = express();
 const PORT = config.port;
 
 let pool;
-const neonPool = new Pool({ connectionString: config.databaseUrl, max: 2 });
 
 const CLIENT_FIELDS = `
   CDPESSOACLI,
@@ -271,11 +269,7 @@ app.use((req, res, next) => {
 });
 
 app.get('/health', async (req, res) => {
-  let lastSuccessfulSync = null;
   try {
-    const latest = await neonPool.query(`SELECT finished_at FROM climer.sync_runs
-      WHERE status='SUCCESS' ORDER BY finished_at DESC LIMIT 1`);
-    lastSuccessfulSync = latest.rows[0]?.finished_at || null;
     await withConnection(async connection => {
       await connection.execute(
         `SELECT 1 FROM DUAL`
@@ -285,7 +279,6 @@ app.get('/health', async (req, res) => {
     res.json({
       ok: true,
       service: 'climer-bridge',
-      lastSuccessfulSync,
       oracle: {
         connected: true
       }
@@ -296,7 +289,6 @@ app.get('/health', async (req, res) => {
 
     res.status(503).json({
       ok: false,
-      lastSuccessfulSync,
       oracle: {
         connected: false
       }

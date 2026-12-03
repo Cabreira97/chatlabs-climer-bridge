@@ -1,14 +1,15 @@
 # CLIMER Bridge
 
-API que expõe dados de clientes do Oracle da CLIMER (`BIS.VW_CLIENTE`) e job que
-espelha esses dados num Postgres (Neon, schema `climer`).
+API que expõe dados de clientes do Oracle da CLIMER (`BIS.VW_CLIENTE`). Existe
+também um job opcional que espelha esses dados num Postgres (Neon, schema
+`climer`); a API não depende dele.
 
-Há dois processos:
+Processos:
 
 | Processo | Comando | O que faz |
 |---|---|---|
 | API HTTP | `npm start` (`node server.js`) | Rotas descritas abaixo |
-| Sync | `npm run sync` | Roda as migrations e copia Oracle → Postgres |
+| Sync (opcional) | `npm run sync` | Roda as migrations e copia Oracle → Postgres |
 
 ## Configuração
 
@@ -21,12 +22,12 @@ Copie `.env.example` para `.env` e preencha. O `.env` não é commitado.
 | `ORACLE_SERVICE` | sim | Service name |
 | `ORACLE_USER` | sim | Usuário |
 | `ORACLE_PASSWORD` | sim | Senha |
-| `DATABASE_URL` | sim | Connection string do Postgres (Neon) |
+| `DATABASE_URL` | só no sync | Connection string do Postgres (Neon). A API não usa |
 | `API_KEY` | sim | Segredo exigido no header `x-api-key` |
 | `PORT` | não | Padrão `3000` |
 
-Toda leitura do `.env` passa por `config.js`. A API não sobe se `API_KEY`,
-`DATABASE_URL` ou `ORACLE_*` estiverem ausentes.
+Toda leitura do `.env` passa por `config.js`. A API não sobe se `API_KEY`
+ou `ORACLE_*` estiverem ausentes.
 
 O driver `oracledb` roda em modo Thick e exige o Oracle Instant Client no
 `LD_LIBRARY_PATH`. A imagem do `Dockerfile` já o inclui.
@@ -52,8 +53,7 @@ traz um código.
 
 ### `GET /health`
 
-Sem autenticação. Testa o Oracle e informa o último sync bem-sucedido
-(`climer.sync_runs`).
+Sem autenticação. Testa a conexão com o Oracle.
 
 `200`:
 
@@ -61,13 +61,12 @@ Sem autenticação. Testa o Oracle e informa o último sync bem-sucedido
 {
   "ok": true,
   "service": "climer-bridge",
-  "lastSuccessfulSync": "2026-10-13T22:56:10.973Z",
   "oracle": { "connected": true }
 }
 ```
 
-`503` quando o Oracle ou o Postgres falham:
-`{ "ok": false, "lastSuccessfulSync": null, "oracle": { "connected": false } }`.
+`503` quando o Oracle falha:
+`{ "ok": false, "oracle": { "connected": false } }`.
 
 ### `GET /v1/capabilities`
 
@@ -158,10 +157,10 @@ Datas anteriores ou iguais a 1800 (sentinela do Oracle) viram `null`.
 ## De onde vêm os dados
 
 As rotas `/v1/*` consultam o **Oracle direto** (`BIS.VW_CLIENTE`), sem passar
-pelo espelho. O Postgres é usado pelo sync e pelo `/health`. Por isso a API
-precisa alcançar o Oracle em tempo de execução.
+pelo espelho. Por isso a API precisa alcançar o Oracle em tempo de execução.
+O Postgres só é usado pelo sync.
 
-## Sync e espelho
+## Sync e espelho (opcional)
 
 `sync-clients.js` copia clientes, telefones, e-mails, crédito
 (`BIS.FIN_CREDITO`) e grupos para o schema `climer` no Postgres, usando tabelas
@@ -174,5 +173,6 @@ separado com Cron Schedule e start command `npm run sync`.
 ## Deploy
 
 O `Dockerfile` inclui o Instant Client. Para o Railway, crie um serviço web com
-o Dockerfile como está e, se quiser o sync, um segundo serviço com o mesmo repo
-e o start command `npm run sync`. Configure as variáveis do `.env` nos dois.
+o Dockerfile como está, com `ORACLE_*` e `API_KEY`. O sync é opcional: se usar,
+crie um segundo serviço com o mesmo repo e o start command `npm run sync`, com
+`ORACLE_*` e `DATABASE_URL`.
