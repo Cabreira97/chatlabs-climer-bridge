@@ -214,9 +214,7 @@ async function main() {
     console.log('');
 
     connection = await oracledb.getConnection({
-      user: config.oracle.user,
-      password: config.oracle.password,
-      connectString: config.oracle.connectString
+      ...config.oracle,
     });
 
     console.log('🔥 Oracle conectado');

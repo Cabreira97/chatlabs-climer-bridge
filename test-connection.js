@@ -7,7 +7,8 @@ oracledb.initOracleClient();
 async function main() {
   let connection;
 
-  const { host, port, service, user, password } = config.oracle;
+  const { host, port, service } = config.oracleParts;
+  const { user, password } = config.oracle;
 
   const serviceConnection =
     `${host}:${port}/${service}`;

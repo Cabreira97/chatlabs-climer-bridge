@@ -9,4 +9,12 @@ docs
 tests
 systemd
 server-v1-backup.js
+check-oracle.js
+credit-columns.js
+focused-discovery.js
+discovery.js
+oracle-business-discovery.js
+inspect-business-targets.js
+inspect-vw-cliente.js
+test-connection.js
 *.md

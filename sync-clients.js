@@ -139,6 +139,8 @@ function assertCreditColumns(actualNames) {
 
 function safeError(error) {
   let message = String(error && error.message || error || 'Erro desconhecido');
+  // Lê process.env direto de propósito: config.* lança se a variável faltar,
+  // e o tratamento de erro não pode falhar por isso.
   for (const key of ['ORACLE_PASSWORD', 'DATABASE_URL', 'API_KEY']) {
     const secret = process.env[key];
     if (secret) message = message.split(secret).join('[REDACTED]');
@@ -299,9 +301,7 @@ async function runSync() {
       climer.client_credit_staging, climer.client_groups_staging`);
 
     oracle = await oracledb.getConnection({
-      user: config.oracle.user,
-      password: config.oracle.password,
-      connectString: config.oracle.connectString,
+      ...config.oracle,
     });
     const creditMetadata = await oracle.execute(`SELECT column_name FROM all_tab_columns
       WHERE owner='BIS' AND table_name='FIN_CREDITO'`, [], {
