@@ -1,4 +1,4 @@
-require('dotenv').config();
+const config = require('./config');
 
 const oracledb = require('oracledb');
 const { Pool } = require('pg');
@@ -271,7 +271,7 @@ async function promote(pg, runId, staged, startedAt) {
 }
 
 async function runSync() {
-  const pool = new Pool({ connectionString: process.env.DATABASE_URL, max: 1,
+  const pool = new Pool({ connectionString: config.databaseUrl, max: 1,
     idleTimeoutMillis: 30000, connectionTimeoutMillis: 15000 });
   let pg, oracle, resultSet, creditResultSet, runId, locked = false;
   const startedAt = Date.now();
@@ -299,9 +299,9 @@ async function runSync() {
       climer.client_credit_staging, climer.client_groups_staging`);
 
     oracle = await oracledb.getConnection({
-      user: process.env.ORACLE_USER,
-      password: process.env.ORACLE_PASSWORD,
-      connectString: `${process.env.ORACLE_HOST}:${process.env.ORACLE_PORT}/${process.env.ORACLE_SERVICE}`,
+      user: config.oracle.user,
+      password: config.oracle.password,
+      connectString: config.oracle.connectString,
     });
     const creditMetadata = await oracle.execute(`SELECT column_name FROM all_tab_columns
       WHERE owner='BIS' AND table_name='FIN_CREDITO'`, [], {

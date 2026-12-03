@@ -1,11 +1,11 @@
-require('dotenv').config();
+const config = require('../config');
 
 const fs = require('node:fs');
 const path = require('node:path');
 const { Client } = require('pg');
 
 async function main() {
-  const client = new Client({ connectionString: process.env.DATABASE_URL });
+  const client = new Client({ connectionString: config.databaseUrl });
   try {
     await client.connect();
     await client.query('BEGIN');

@@ -1,4 +1,4 @@
-require('dotenv').config();
+const config = require('./config');
 
 const oracledb = require('oracledb');
 
@@ -7,9 +7,7 @@ oracledb.initOracleClient();
 async function main() {
   let connection;
 
-  const host = process.env.ORACLE_HOST;
-  const port = process.env.ORACLE_PORT || '1521';
-  const service = process.env.ORACLE_SERVICE;
+  const { host, port, service, user, password } = config.oracle;
 
   const serviceConnection =
     `${host}:${port}/${service}`;
@@ -27,7 +25,7 @@ async function main() {
   console.log('Host:', host);
   console.log('Porta:', port);
   console.log('Banco:', service);
-  console.log('Usuário:', process.env.ORACLE_USER);
+  console.log('Usuário:', user);
   console.log('Oracle Client:', oracledb.oracleClientVersionString);
   console.log('');
 
@@ -47,8 +45,8 @@ async function main() {
       console.log(`Tentando conexão usando ${attempt.name}...`);
 
       connection = await oracledb.getConnection({
-        user: process.env.ORACLE_USER,
-        password: process.env.ORACLE_PASSWORD,
+        user,
+        password,
         connectString: attempt.connectString
       });
 
